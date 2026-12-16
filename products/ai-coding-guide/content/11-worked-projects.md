@@ -3,9 +3,9 @@
 The three running examples from earlier chapters, each taken from brief to finished. Every project shows its seven-part brief, the plan, the trips round the loop, and the mistakes the five checks caught before they did any harm.
 {: .lede }
 
-The projects, businesses, figures and every exchange with an assistant in this chapter are illustrative. They were written to show the method. Your assistant will word things differently, propose a different plan and make different mistakes.
+The projects, businesses, figures and every exchange with an assistant in this chapter are illustrative, written to show the method. Your assistant will word things differently and make different mistakes.
 
-Each project follows the loop from Chapter 5, The loop: how to work with a coding assistant: 1 Brief, 2 Plan, 3 Build one small step, 4 Check, 5 Save. Steps 3 to 5 repeat for every small step in the plan, so each project has a table of rounds. The checks are the five from Chapter 7, Checking work you cannot read, called by the names used there.
+Each project follows the loop from Chapter 5, The loop: how to work with a coding assistant: 1 Brief, 2 Plan, 3 Build one small step, 4 Check, 5 Save. Steps 3 to 5 repeat for every small step in the plan, so each project has a table of rounds. The checks are the five from Chapter 7, Checking work you cannot read.
 
 ## Project 1. The monthly report script
 
@@ -23,7 +23,7 @@ A shop with three branches exports its sales from the till system as CSV files, 
 | Not included | Charts, emailing the report, connecting to the till system. |
 | Done when | Run on March's exports, every total matches the March report I made by hand, to the cent. |
 
-The last part is the most useful line in the brief. March already has answers known to be right, which makes check 2 possible from the first round.
+March already has answers known to be right, which makes check 2 possible from the first round.
 
 ### Step 2: Plan
 
@@ -53,7 +53,7 @@ git commit -m "Combine all exports in folder, row count checked"
 
 ### What went wrong and how it was caught
 
-**Round 3: totals that silently skipped rows.** The hand-made March report said 48,210.50. The script said 46,975.00. Nothing crashed and no warning appeared. The output was a tidy table, and with no known answer to hold it against it would have been accepted.
+**Round 3: totals that silently skipped rows.** The hand-made March report said 48,210.50. The script said 46,975.00. Nothing crashed and no warning appeared. With no known answer to hold it against, the tidy table would have been accepted.
 
 *Caught by check 2, Test it against answers you already know.* Finding the cause took check 3, Ask for a plain-English explanation.
 
@@ -69,8 +69,7 @@ The assistant had added a tidy-up step nobody asked for. The fix was one instruc
 
 *Caught by check 1, Run it yourself,* by opening the output and reading it instead of trusting the message that the script had finished. The fix was to state the date format outright and to stop with a clear message on any date that does not fit. The brief had said day/month/year all along, and the assistant had not used it.
 
-!!! tip "A right total can hide a wrong date"
-    The grand total for March was correct while the dates were wrong, because every row was still counted once. One matching figure does not vouch for the others. Compare each kind of output with a known answer.
+The grand total for March was correct the whole time the dates were wrong, because every row was still counted once. One matching figure does not vouch for the others.
 
 ### What done looked like
 
@@ -78,9 +77,8 @@ The assistant had added a tidy-up step nobody asked for. The fix was one instruc
 - [ ] Weekly totals add up to the grand total and all fall in March.
 - [ ] The rows-left-out sheet lists two rows with no Amount, and the file each came from.
 - [ ] The export files are unchanged after the run.
-- [ ] Following the README from a fresh terminal window (the place where you type commands) works.
 
-Six saves, two of them delayed by a caught mistake. The script needs no hosting. April's report was made by putting April's exports in the folder and running one command.
+Six saves, two of them delayed by a caught mistake. The script needs no hosting. April's report meant putting April's exports in the folder and running one command.
 
 ---
 
@@ -102,12 +100,10 @@ A garden maintenance business wants a single page: what it does, the suburbs it 
 
 ### Step 2: Plan
 
-The assistant was asked for a plan and for one decision in particular: how the form's messages would reach the owner.
-
 !!! example "The plan that came back"
     Plain HTML for the page and CSS for the styling, with no framework (a ready-made structure for larger sites), because one page does not need one. Static site hosting. For the form, two options: a form service that receives each message and emails it on, or a small program of your own on an app platform. The form service is recommended, since it leaves nothing of yours running. Seven steps: (1) page structure with the real text; (2) styling and phone layout; (3) photos; (4) the form on the page; (5) connect the form to the form service; (6) publish to the static host; (7) domain and HTTPS.
 
-The form service was chosen for the reason given. Chapter 10, Putting it online, explains why a static site cannot receive a form by itself.
+The form service was chosen. Chapter 10, Putting it online, explains why a static site cannot receive a form by itself.
 
 ### Steps 3 to 5: Build one small step, Check, Save
 
@@ -125,9 +121,9 @@ The form service was chosen for the reason given. Chapter 10, Putting it online,
 
 **Round 4: a form that accepted empty submissions.** The assistant reported that the form was complete and showed a thank-you message. Pressing Send with every box empty also showed the thank-you message.
 
-*Caught by check 1, Run it yourself,* by doing the wrong thing on purpose. The brief's Rules and its Done when line both said an empty form must be refused, so there was a specific thing to try. The fix marked the three fields as required and told the visitor what was missing.
+*Caught by check 1, Run it yourself,* by doing the wrong thing on purpose. The brief said an empty form must be refused, so there was a specific thing to try. The fix marked the three fields as required and told the visitor what was missing.
 
-**Round 5: an email address exposed to spam.** With the form service connected, a test enquiry arrived in the owner's inbox. Everything visible worked. Before saving, the project was given to a fresh session that had seen none of the earlier conversation.
+**Round 5: an email address exposed to spam.** With the form service connected, a test enquiry arrived in the owner's inbox. Before saving, the project was given to a fresh session that had seen none of the earlier conversation.
 
 !!! say "The second review"
     "You are reviewing a one-page website with a contact form, written by someone else. Read brief.md and then every file. List anything that breaks a rule in the brief, and anything a stranger or an automated program could misuse once this is public. Do not fix anything. Put the most serious first."
@@ -137,10 +133,7 @@ The form service was chosen for the reason given. Chapter 10, Putting it online,
 
 *Caught by check 4, Get a second review in a fresh session.* The first session had written that hidden field and had no reason to question its own work. The page looked identical with or without the problem, so running it could not have found it.
 
-The destination address was moved into the form service's own settings, where visitors cannot see it. The service's spam filtering was switched on and set to reject messages with an empty body. A hidden extra field was added that a person never sees and a simple automated program tends to fill in, so that anything arriving with it filled is discarded. A length limit went on the message box. None of this stops all spam. It removes the easiest routes in.
-
-!!! warn "A key in the page is public"
-    A form service may give you an identifier to put in the page and a separate secret key for managing the account. Anything in a web page can be read by every visitor. Ask your assistant which of the two the page needs, and keep the other out of the code altogether. See Chapter 9, Secrets, safety and money.
+The destination address was moved into the form service's own settings, where visitors cannot see it. The service's spam filtering was switched on and set to reject messages with an empty body. A hidden extra field was added that a person never sees and a simple automated program tends to fill in, so that anything arriving with it filled is discarded. A length limit went on the message box. None of this stops all spam, but it removes the easiest routes in.
 
 ### What done looked like
 
@@ -149,13 +142,13 @@ The destination address was moved into the form service's own settings, where vi
 - [ ] Searching the published page's source for the owner's email address found nothing.
 - [ ] The page opened on the business's domain, and the plain address moved on to the secure one.
 
-Seven saves. The domain was registered in the owner's name with automatic renewal on.
+Seven saves, and a domain registered in the owner's name with automatic renewal on.
 
 ---
 
 ## Project 3. The equipment loan tracker
 
-An office lends cameras, projectors and laptops to about twenty staff and tracks them on a paper sheet that is often wrong. With a database, a login and more than one user, this is the hardest of the three projects and the one where a missed mistake matters most.
+An office lends cameras, projectors and laptops to about twenty staff and tracks them on a paper sheet that is often wrong. With a database, a login and several users, this is the hardest of the three and the one where a missed mistake matters most.
 
 ### Step 1: Brief
 
@@ -169,7 +162,7 @@ An office lends cameras, projectors and laptops to about twenty staff and tracks
 | Not included | Email reminders, barcode scanning, booking ahead, a phone app. |
 | Done when | The administrators have run a week of real loans in it beside the paper sheet and the two agree, every page refuses a logged-out visitor, and a backup has been restored once. |
 
-The Not included list earned its place. The assistant offered email reminders twice during the build, and both times the answer was to point at the brief.
+The assistant offered email reminders twice during the build. Both times the answer was to point at the Not included list.
 
 ### Step 2: Plan
 
@@ -191,11 +184,11 @@ Login comes fifth, although the rules say nothing is visible without it. That wa
 | 7 | Overdue list | Test it against answers you already know: loans due yesterday, today and tomorrow. Saved. |
 | 8 | Publish and backups | Run it yourself, on the published address, logged out and logged in. Saved. |
 
-In round 4 nothing went wrong, and the reason is worth noting. Before any code was written, six cases were listed with the answer each should give: lend a free item (allowed), lend an item already out (refused), return it and lend it again (allowed), and so on. The assistant turned the list into automated tests, small programs that run the cases and report pass or fail. Every later round ended by running them, so a change that broke the rule would have shown up at once.
+Nothing went wrong in round 4. Before any code was written, six cases were listed with the answer each should give: lend a free item (allowed), lend an item already out (refused), return it and lend it again (allowed), and so on. The assistant turned the list into automated tests, small programs that run the cases and report pass or fail. Every later round ended by running them.
 
 ### What went wrong and how it was caught
 
-**Round 5: a page that opened for a logged-out user who typed its address.** The login page worked. A wrong password was refused, a right one was accepted, and logging out returned to the login page. Then, still logged out, the address of the equipment list was typed into the browser's address bar, and the full list appeared.
+**Round 5: a page that opened for a logged-out user who typed its address.** The login page worked: a wrong password was refused and a right one accepted. Then, after logging out, the address of the equipment list was typed into the browser's address bar, and the full list appeared.
 
 *Caught by check 1, Run it yourself.* The explanation, when asked for, was that the login requirement had been added to the home page only. Every other page was open to anyone who knew or guessed its address.
 
@@ -206,7 +199,7 @@ Protecting pages one at a time leaves the next new page open by default. Requiri
 
 **Round 5 again: a secret key written into the code.** At the end of the step the assistant summarised what it had changed. One line read: "Set the session secret key in app.py." The app uses that key to sign the small record in the browser that says who is logged in. Anyone who knows the key can forge that record.
 
-*Caught by check 5, Read the summary of what changed.* The brief said no secrets in the code, and the summary said in plain words that one had been put there. The app was changed to read the key from an environment variable, a named setting kept outside the code. Then a new key was generated and the old one thrown away. The old key had never been committed, because the round had not been saved, but it had appeared in a file and in the conversation, and replacing a key at this stage costs nothing. A secret that has reached a commit or a remote repository takes more care, and Chapter 9 covers it.
+*Caught by check 5, Read the summary of what changed.* The brief said no secrets in the code, and the summary said in plain words that one had been put there. The app was changed to read the key from an environment variable, a named setting kept outside the code. Then a new key was generated and the old one thrown away. The old key had never been committed, because the round had not been saved, but it had appeared in a file and in the conversation, and replacing a key at this stage costs nothing. A secret that has reached a commit or a remote repository takes more care. See Chapter 9, Secrets, safety and money.
 
 **Round 6: a hidden button with an open address behind it.** Staff no longer saw the buttons for adding equipment or recording a return. A fresh session was asked what a logged-in staff member could do that the brief reserved for administrators.
 
@@ -229,8 +222,6 @@ Eight saves over several sessions, each session started fresh with the brief, th
 
 ## What the three projects have in common
 
-Every serious mistake in this chapter produced something that looked finished. A total appeared, a thank-you message showed, a login page worked, and the assistant reported success each time.
-
-The mistakes were caught because the brief said what right looked like before any code existed. The March figures, the rule about the owner's address and the rule that nothing is visible without a login each became a specific thing to try. A vague brief would have given the checks nothing to hold the work against.
+Every serious mistake in this chapter produced something that looked finished, and the assistant reported success each time. The mistakes were caught because the brief said what right looked like before any code existed. The March figures, the rule about the owner's address and the rule that nothing is visible without a login each became a specific thing to try.
 
 No single check found everything. Running the page could not reveal a hidden email address, and a review could not know that March should total 48,210.50. Use all five, and delay the save until the step in front of you has passed.

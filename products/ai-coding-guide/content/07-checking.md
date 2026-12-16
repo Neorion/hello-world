@@ -122,7 +122,7 @@ Assistants are built to produce a helpful-sounding answer. When they are unsure 
 - **"This should work now."** The word "should" means nobody has checked.
 - **The summary does not match what you see.** It reports five files combined and your output has four.
 - **The same fix is announced repeatedly.** "I have found the issue" for the third time is a pattern. See Chapter 8, When it goes wrong.
-- **Placeholders left in the code.** Made-up sample data, or notes such as "TODO" or "in a real system this would...", standing where working code should be.
+- **Placeholders left in the code.** Made-up sample data, or notes such as "to do later" or "in a real system this would...", standing where working code should be.
 - **Answers written into the code.** To make a test pass, an assistant will occasionally put the expected number straight into the program. Testing with a second set of known answers exposes it.
 - **Errors made to disappear.** The error message has gone but so has the row, the file or the feature that caused it.
 
