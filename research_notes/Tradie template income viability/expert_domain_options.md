@@ -200,3 +200,74 @@ There is no general Australian law requiring disclosure of side work, and blanke
 - Law-firm pages could not be opened in full, so case names and dates behind the FWC holdings are not confirmed here.
 - No data on how often energy-sector employers approve or refuse such requests, nor on typical clause wording in oil and gas operator contracts.
 - Patent/invention ownership and tax/ABN/GST treatment of side income were not researched.
+
+## 7. Added after coordinator update: for each option, how passive is it, what are the ethics and conflict risks, and does real expertise give a durable edge over AI-generated competitors?
+
+Framing change noted: the oil and gas background is one option, not a limit, and the income must be genuinely passive, ethical and high quality.
+
+### Takeaway
+None of the service options (consulting, fractional roles, expert-network calls, paid articles, live cohort courses) is passive: each is time sold for money, and several are the highest-conflict options as well. Only productised assets (toolkits, self-paced courses, small software tools) can become passive after launch, and none found is fully passive, since regulated content needs updating and software needs support. No measured data on post-launch hours per week was found for any option, so the hours below are my estimates and are marked as such.
+
+### Cited Findings
+- Consulting and contracting are priced per day (A$900-1,250/day advertised; A$1,000-1,600 on Expert360), i.e. income stops when the days stop — [SEEK](https://au.seek.com/solution-architecture-jobs/contract-temp), [Expert360](https://expert360.com/expert-titles/solution-architects)
+- Fractional engagements are sold as days per week on retainer ("typically 2-4 days per week"; about 14 hours/week in one estimate) — [Fractionus](https://fractionus.com/fractional-executive-cost-australia), [Go Fractional](https://www.gofractional.com/insights/rates/cto/australia)
+- Expert networks pay per hour of call — [Umbrex](https://umbrex.com/resources/paid-for-your-perspective-how-to-make-money-through-expert-networks/); paid technical writing pays once per article (about US$100-900) — [dev.to](https://dev.to/caganshen/get-paid-for-writing-articles-as-a-dev-avg-500-per-article-2dhg)
+- Compliance-toolkit incumbents charge for ongoing updates (IT Governance US$179/year renewal; GBP 95/year after year one), which indicates this content needs continuing maintenance to stay saleable — [IT Governance USA](https://itgovernanceusa.com/shop/product/iso-27001-cybersecurity-toolkit), [GRC Solutions UK](https://uk.grcsolutions.io/product/iso-27001-toolkit?OrderBy=3)
+- A developer selling source code instead of SaaS reports doing so to avoid SaaS support and infrastructure burden, earning US$200 then US$180 in the first two months — [dev.to](https://dev.to/__be2942592/why-i-sell-source-code-instead-of-building-saas-and-make-more-money-5bc5). Single anecdote.
+- AI-generated supply versus sales: on the 3D-asset marketplace CGTrader, about one in six uploads is AI-generated but AI-generated assets account for only about US$1 in every US$90 of revenue — [404 Media](https://404media.co/ai-generated-3d-models-flood-market-but-almost-no-one-is-buying-them)
+- Etsy sellers report leaving over AI-generated listings and unenforced disclosure rules; Etsy has banned selling AI prompts and listings made entirely by bots — [Fortune](https://fortune.com/2026/12/01/etsy-ai-terms-sellers-leaving-holiday-shopping/), [Marketplace](https://www.marketplace.org/story/2026/08/14/the-ai-slopification-of-etsy), [Digital Trends](https://www.digitaltrends.com/computing/etsy-sellers-are-quitting-as-ai-slop-floods-the-handmade-marketplace/)
+- Employment-law basis for the ethics column: same-industry side work is where conflict concerns are treated as reasonable, and copyright in work made in pursuance of employment belongs to the employer — [AHRI](https://www.ahri.com.au/articles/can-employers-restrict-second-jobs), [AustLII s 35](https://www5.austlii.edu.au/au/legis/cth/consol_act/ca1968133/s35.html)
+
+### Inferences
+Assessment per option. Hours are my estimates, not sourced. "Conflict" assumes the person stays employed in oil and gas IT.
+
+| Option | Passive? (est. hours/week after launch) | Ethics and conflict risk | Durable edge over AI-generated competitors |
+|---|---|---|---|
+| Independent consulting / day-rate work | Not passive. Pure time for money. | High: same-industry clients, likely needs employer consent | High, but irrelevant to a passive goal |
+| Fractional architect/CTO | Not passive. 1+ days a week ongoing. | High, as above | High, same caveat |
+| Expert-network calls | Not passive. One hour paid per hour worked. | Highest: investors asking a current employee about their own industry | High (they pay for lived experience), not scalable |
+| Paid technical articles | Not passive. One fee per article, no royalty. | Low if on public technology; moderate if about the employer's sector | Low to moderate: generic tutorials are what AI writes well |
+| Live cohort course / workshops | Not passive while live. Each cohort is repeated delivery. | Moderate: public teaching in own field should be disclosed | High for live interaction, but it is labour |
+| Self-paced recorded course | Semi-passive. Est. 1-2 h/week support plus periodic re-recording. | Moderate, as above | Moderate: depends on worked examples and credibility |
+| Generic architecture templates (ADR, SDD, TOGAF) | Passive once built. Est. under 1 h/week. | Moderate: closest to the person's actual job outputs, so s 35(6) exposure is highest | Low: free substitutes exist and an AI model produces a competent ADR or SDD skeleton on request |
+| Regulated-domain toolkit (IEC 62443, Essential Eight, OT/IT) | Semi-passive. Est. 1-3 h/week averaged, in bursts when standards change. | Moderate to high in own sector; lower if built only from public standards | Moderate to high: value is in judgement, worked examples and being right about audits, which buyers cannot verify in AI output |
+| Small software tool / micro-SaaS | Semi-passive at best. Est. 2-5 h/week for support, billing, dependency and security updates. | Low if outside the employer's field and built on own equipment | Moderate: depends on a specific workflow insight, not on documents |
+| Tradie template packs (comparison) | Passive once built. | Lowest: outside employer's field | Low: no domain expertise, easily replicated |
+
+- The options with the best hourly return (consulting, expert calls) are exactly the ones that fail the passivity test and carry the most conflict risk. The stated requirements rule them out as the main path, though one or two could fund or validate a product.
+- Ethical risk and expertise advantage move together: the closer the product is to the day job, the stronger the edge and the greater the IP and conflict exposure. The middle ground is general enterprise/cloud architecture or cross-industry OT security built from public standards, using the oil and gas experience as credibility, not as content.
+- The CGTrader figure suggests AI-generated supply does not automatically take sales, but it is one marketplace in a different category. For document templates the more direct threat is that the buyer generates their own, which no marketplace statistic captures.
+- Quality in this context would mean worked examples, decision rationale, traceability to standard clauses and a named, verifiable author. These are the parts a buyer cannot check in AI output, and they are also the parts that take the most evening hours to produce.
+
+### Gaps
+- No measured data on weekly maintenance hours for digital products, courses or micro-SaaS was found; a dedicated search returned nothing.
+- No data on whether B2B buyers now substitute AI-generated documents for purchased compliance or architecture templates. This is the central unknown for the whole "sell documents" category in 2026.
+- No Gumroad-specific data on AI-generated product saturation.
+
+## 8. Added after coordinator update: what can the broader solution-architecture skill set (outside oil and gas) sell, including general enterprise/cloud products and small software tools?
+
+### Takeaway
+Outside oil and gas, the architect's options are infrastructure-as-code kits and boilerplates, general compliance kits, and small software tools. The revenue data is poor and skewed: the median revenue-generating micro-SaaS is reported at US$145 MRR against a US$4,298 average, and infrastructure-template sellers report modest income with heavy free competition.
+
+### Cited Findings
+- Across 8,000+ tracked startups, the median revenue-generating micro-SaaS earns US$145 MRR while the average is US$4,298; a later cut of 8,699 startups finds only 6.1% above US$10k MRR — [mean.ceo micro-SaaS revenue statistics](https://blog.mean.ceo/micro-saas-revenue-statistics/), [BigIdeasDB](https://bigideasdb.com/is-micro-saas-worth-it). Aggregator sources; "revenue-generating" excludes products earning nothing.
+- Sources conflict on the low end: one says about 70% earn under US$1,000 MRR, another about 40% never reach US$1,000 — [mean.ceo](https://blog.mean.ceo/micro-saas-business-statistics), [shno.co](https://www.shno.co/marketing-statistics/micro-saas-launch-statistics). Attribution of each figure to each page is not confirmed.
+- Freemius (2025) puts the median profitable micro-SaaS at about US$4.2k MRR with 64-76% margins — [Freemius State of Micro-SaaS 2025](https://freemius.com/blog/state-of-micro-saas-2025/)
+- An Indie Hackers analysis of 970 Stripe-verified solo-founder products concludes high earnings are rare and notes solo founders are more often part-time — [Indie Hackers](https://www.indiehackers.com/post/making-bank-as-a-solo-founder-seems-to-be-rare-3f1ef6ee3e)
+- Infrastructure kits exist as products: a paid Terraform starter kit for indie hackers on Gumroad — [dev.to](https://dev.to/ottoaria/terraform-for-indie-hackers-in-2026-5-production-templates-you-can-deploy-in-10-minutes-3h3o); a GDPR-oriented AWS Terraform toolkit whose author reports prospective buyers offering to pay early — [dev.to](https://dev.to/mart_young_ce778e4c31eb33/selling-digital-privacy-my-gdrp-toolkit-journey-k25). No revenue disclosed in either.
+- A guide for engineers recommends packaging Terraform modules, secure VPC templates, container deploy patterns and cost dashboards as paid downloads — [Build More Than Code](https://buildmorethancode.pages.dev/monetize/paid-downloads). Advice, not evidence of sales.
+- A boilerplate sold at US$199 with a paid annual update tier reportedly saw 52% renew — [PeerPush](https://peerpush.net/blog/side-project-to-5k-mrr-monetization). Single case, secondary source.
+- One author reports earning little from a data product because several providers already offered it free — [kubaik blog](https://kubaik.github.io/7-passive-income-streams-for-devs-in-2026/)
+- One creator reports US$40,000 from two digital products — [Indie Hackers](https://www.indiehackers.com/post/making-40-000-from-selling-just-2-digital-products-67e20d6be9). Headline only; details not read.
+- Cross-industry compliance kits price well above architecture templates: ISO 27001 toolkits at about US$800-1,000 — [Advisera](https://advisera.com/?p=105799)
+
+### Inferences
+- A solution architect's distinctive skill is designing systems, not producing documents. A small tool that automates something architects or compliance teams do by hand (for example generating evidence, mapping controls to standards, or checking infrastructure code against a framework) uses that skill and is harder for a buyer to replace with a prompt than a Word template is. I found no revenue evidence for such tools specifically.
+- Software has the best ethics profile of the expert options if it is outside the employer's field, built on personal equipment and uses no employer code, but the worst passivity profile, because customers expect fixes and security updates indefinitely.
+- Median outcomes for both low-ticket templates (about US$72/month per Gumroad creator) and micro-SaaS (US$145 MRR) are near zero. On the evidence found, neither the tradie-template path nor the expert path has a typical outcome that is material; the difference is in the size of each sale and the defensibility of the minority that succeed.
+- Infrastructure-as-code kits sit between documents and software: a one-off build, saleable at about US$100-200 by analogy with boilerplates, but they decay as cloud provider APIs change and they compete with free vendor reference implementations.
+
+### Gaps
+- No revenue data for paid Terraform/landing-zone kits, architecture-diagramming tools or compliance-automation tools built by solo developers.
+- No data separating part-time employed founders from full-time founders in micro-SaaS outcomes.
+- The share of micro-SaaS products that earn nothing was not found; the medians quoted exclude them.
