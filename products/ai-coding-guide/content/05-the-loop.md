@@ -19,9 +19,9 @@ The order matters most at the end. You check before you save, and you save befor
 
 ### Step 1. Brief
 
-The brief is your written description of the project, in seven parts. Chapter 4, Writing a brief the AI can build from, covers it in full. Keep the brief as a file in your project folder so the assistant can read it at the start of every session and so you can correct it as you learn.
+The brief is your written description of the project, in seven parts. Chapter 4, Writing a brief the AI can build from, covers it in full. Keep the brief as a file in your project folder so the assistant can read it at the start of every session (each new conversation) and so you can correct it as you learn.
 
-When your idea of the project changes, change the brief first and then tell the assistant. A brief that no longer matches what you want will quietly steer later sessions the wrong way.
+When your idea of the project changes, change the brief first and then tell the assistant.
 
 ### Step 2. Plan
 
@@ -36,12 +36,12 @@ A library is code written by other people that your project borrows to do a comm
 - Does the first step produce something small that works, such as reading one file and printing its row count?
 - Does the plan include anything from the "Not included" part of your brief? Ask for it to be removed.
 - Are the assistant's questions sensible? Answer them, and add the answers to the brief.
-- Is there a tool or service in the plan that you have never heard of? Ask what it is, whether it costs money, and whether a simpler option exists.
+- Is there a tool or service you have never heard of? Ask what it is, whether it costs money, and whether a simpler option exists.
 
-Push back until the plan is right, then ask the assistant to save it in the project folder as a file, for example `plan.md`. A plan that exists only in the conversation is lost when the session ends.
+When the plan is right, ask the assistant to save it in the project folder as a file, for example `plan.md`. A plan that exists only in the conversation is lost when the session ends.
 
 !!! tip "Ask for the simplest version"
-    Assistants tend to propose more than you need: extra features, extra tools, extra structure. A useful standing question is "What is the simplest version of this plan that still meets the brief?"
+    Assistants tend to propose more than you need. A useful standing question is "What is the simplest version of this plan that still meets the brief?"
 
 ### Step 3. Build one small step
 
@@ -52,7 +52,7 @@ Ask for one step from the plan. Say which one, and say that it should stop there
 
 A step is small enough when three things are true: you can describe it in one sentence, you can check it in a few minutes, and if it turned out wrong you would not mind throwing it away. For the monthly report script, "read every CSV file in the folder and print how many rows each has" is a good step. A CSV file is a plain-text table, the kind most systems can export. "Build the report" is far too big to be one step.
 
-While the assistant works, a coding agent (the kind of tool that works in your project folder and runs commands itself) may ask permission to run commands. Read each request. Chapter 9, Secrets, safety and money, lists the ones to be careful with.
+A coding agent, the kind of tool that works in your project folder and runs commands itself, may ask permission as it goes. Read each request. Chapter 9, Secrets, safety and money, lists the commands to be careful with.
 
 ### Step 4. Check
 
@@ -75,8 +75,6 @@ Small steps feel slow. They are faster overall, for four reasons.
 - **You stay in charge.** You see each piece arrive and can change direction before more is built on top of it.
 - **The assistant makes fewer mistakes.** A narrow request leaves less room for it to guess, wander or rewrite things you did not ask about.
 
-The usual way a project goes wrong is one large request, a large amount of code in reply, and a problem somewhere inside it that neither you nor the assistant can pin down.
-
 ## When to start a fresh session
 
 A session is one continuous conversation with the assistant. The assistant knows only what is in that conversation and in the files it reads. It carries nothing over from yesterday unless it is written down in the project.
@@ -89,8 +87,7 @@ Start a fresh session when:
 - the assistant forgets a rule you gave it earlier, or contradicts itself
 - it has tried to fix the same problem twice without success
 - it starts changing things you did not ask it to touch
-- your tool warns that the conversation is getting long
-- you are coming back after a break and cannot remember where things stood.
+- your tool warns that the conversation is getting long.
 
 Before you close a session, make sure the next one can pick up the thread.
 
@@ -102,7 +99,7 @@ Check the work, save it with a commit, and close the session. Open the next one 
 !!! say "Opening a new session"
     "Read brief.md and plan.md. Tell me in a few sentences what this project is, what has been done and what the next step is. Do not change anything yet."
 
-If the summary is wrong, the files are wrong or incomplete. Correct them before you build anything.
+If the summary is wrong, correct the files before you build anything.
 
 ## The project instructions file
 
@@ -129,7 +126,7 @@ To run and test
 - Run the tests with: python -m pytest
 ```
 
-The last section is worth having once your project can run. A test is a small program that checks your code gives the right answer, and Chapter 7 explains them. The commands shown are examples only; your assistant will tell you the right ones for your project.
+A test is a small program that checks your code gives the right answer; Chapter 7 explains them. The commands shown are examples only, and your assistant will tell you the right ones for your project.
 
 Keep the file to a page. When the assistant does something you dislike twice, add a rule. When a rule stops mattering, delete it. The guide's templates include a project instructions file you can start from.
 
@@ -145,13 +142,12 @@ Here is an illustrative session on the monthly report script. Your steps and tim
 | 0&nbsp;min | You open a new session and ask the assistant to read the brief and plan and say what comes next. It answers: step 3, add up the amount column for each category. |
 | 3&nbsp;min | You ask for step 3 only. The assistant changes one file and tells you how to run it. |
 | 8&nbsp;min | You run the script on your small test folder. One category total is lower than the figure you worked out by hand. |
-| 10&nbsp;min | You tell the assistant the expected and actual figures. It finds that rows with a blank category were being skipped, and asks what you want done with them. |
-| 12&nbsp;min | You decide blanks go under "Uncategorised" and add that rule to the brief. The assistant makes the change. |
+| 10&nbsp;min | You give the assistant the expected and actual figures. It finds that rows with a blank category were skipped. You decide blanks go under "Uncategorised" and add that rule to the brief. |
 | 16&nbsp;min | You run it again. The totals match. You read the assistant's summary of what changed. |
 | 18&nbsp;min | You commit with the message "Add category totals, blank category counted as Uncategorised". The plan file is updated. |
 | 20&nbsp;min | You ask for step 4. |
 
-Nothing dramatic happened, and that is the mark of a session going well. A mistake appeared, it was caught within minutes by a check, a decision was made by you, and the working state was saved.
+A mistake appeared, a check caught it within minutes, you made the decision, and the working state was saved. Most good sessions are this uneventful.
 
 At the end of any session, you should be able to tick all of these.
 
@@ -161,4 +157,4 @@ At the end of any session, you should be able to tick all of these.
 - [ ] Any decision that changed what I want is written in the brief.
 - [ ] I could explain to a colleague, in a few sentences, what was built today.
 
-If you cannot tick the last one, ask the assistant to explain the day's changes in plain English before you close the session. Building things you cannot describe is how a project slips out of your control.
+If you cannot tick the last one, ask the assistant to explain the day's changes in plain English before you close the session.

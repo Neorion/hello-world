@@ -5,7 +5,7 @@ You do not have to read code to know whether it works. You have to know what the
 
 ## The five checks
 
-An assistant will tell you the work is finished and correct in the same confident tone whether or not it is. Its word is not evidence. These five checks are.
+An assistant will tell you the work is finished and correct in the same confident tone whether or not it is. The five checks below give you evidence of your own.
 
 | Check | What it catches | When to use it |
 |---|---|---|
@@ -15,7 +15,7 @@ An assistant will tell you the work is finished and correct in the same confiden
 | 4&nbsp;Get a second review in a fresh session | Mistakes the first session cannot see in its own work | Before you rely on the result, and for anything risky |
 | 5&nbsp;Read the summary of what changed | Changes you did not ask for | Every step, before you save |
 
-Checks 1 and 5 take a minute or two and belong in every turn of the loop. The others take longer, and you use them in proportion to what a mistake would cost.
+Checks 1 and 5 take a minute or two and belong in every turn of the loop. Use the others in proportion to what a mistake would cost.
 
 ### Check 1. Run it yourself
 
@@ -23,13 +23,11 @@ Run the program on your own computer and look at what comes out. Do not accept t
 
 For a script, open the output file and look at it properly: the right columns, a sensible number of rows, figures of a believable size. For a website or app, use it the way a real person would. Click every button, fill in every form, press the back button, try it on a phone.
 
-Then use it the way a careless person would. Leave a required box blank. Type letters where a number belongs. Click submit twice.
-
 ### Check 2. Test it against answers you already know
 
 This is the strongest check you have, because it needs no knowledge of code at all. Give the program an input for which you already know the correct output, and compare.
 
-You already hold known answers. Last month's report that you built by hand is one. A calculation you can do on paper is another. The later section on known-answer testing shows how to set this up for the monthly report script.
+You already hold known answers: last month's report that you built by hand, or a calculation you can do on paper. The later section on known-answer testing shows how to set this up for the monthly report script.
 
 ### Check 3. Ask for a plain-English explanation
 
@@ -38,20 +36,18 @@ Ask the assistant to describe what the code does, step by step, in words. You ar
 !!! say "Asking for an explanation"
     "Explain in plain English what this script does with each file, step by step, as if to someone who has never programmed. Include every rule it applies and every case it skips or ignores. List any assumptions you made that are not in the brief."
 
-Read the answer slowly. The useful finds are sentences such as "rows with no date are skipped" or "amounts are rounded to whole dollars". Each one is a decision the assistant made for you. Decide whether you agree, and put the ruling in your brief.
+Read the answer slowly. The useful finds are sentences such as "rows with no date are skipped" or "amounts are rounded to whole numbers". Each one is a decision the assistant made for you. Decide whether you agree, and put the ruling in your brief.
 
 An explanation describes what the assistant believes the code does. It can be wrong, which is why this check sits alongside checks 1 and 2 and does not replace them.
 
 ### Check 4. Get a second review in a fresh session
 
-An assistant reviewing its own work in the same conversation tends to agree with itself. A new session has no memory of the choices already made and reads the code cold.
+An assistant reviewing its own work in the same conversation tends to agree with itself. A new session, meaning a new conversation, has no memory of the choices already made and reads the code cold.
 
 !!! say "Asking for a second review"
     "You are reviewing a project you have not seen before. Read brief.md, then read the code. Do not change anything. List: anything in the brief that the code does not do, anything the code does that the brief did not ask for, inputs that would give a wrong result or a crash, and anything unsafe. Order the list by how serious each item is."
 
-You will get a list. Some items will be real, some will be matters of taste, and some will be mistaken. Take the serious ones back to your working session one at a time, and for each ask for a small test that shows the problem before anything is changed.
-
-If you have access to a second, different assistant, using it for the review can catch more, because different tools make different mistakes. Check that sharing the code with another service is allowed before you do; see Chapter 9, Secrets, safety and money.
+Some items on the list will be real, some matters of taste, and some mistaken. Take the serious ones back to your working session one at a time, and for each ask for a small test that shows the problem before anything is changed.
 
 ### Check 5. Read the summary of what changed
 
@@ -76,9 +72,9 @@ Make a folder called `test-data` with three tiny files that you write yourself. 
 
 Before you run anything, write down what the summary must show: 5 rows read, three files listed, a grand total of 1,400.00.
 
-These three files are small, but each one sets a trap. The first has cents that must add up exactly. The second has a comma inside a number and a negative amount. The third is empty. If the script reports a total of 1,600.00, it has treated the refund as positive. If it reports 200.00 or stops with an error, it could not read the number with the comma. If `west.csv` is missing from the summary, the script drops empty files, and you need to decide whether that is what you want.
+Each file sets a trap: cents that must add up exactly, a comma inside a number, a negative amount, an empty file. If the script reports a total of 1,800.00, it has treated the refund as positive. If it reports 200.00 or stops with an error, it could not read the number with the comma. If `west.csv` is missing from the summary, the script drops empty files, and you need to decide whether that is what you want.
 
-Then add the second kind of known answer: real history. Copy the exports from a month you have already reported by hand into a separate folder, run the script on them, and compare every figure with the report you made. A difference means one of the two is wrong. Sometimes it is the old manual report, which is worth knowing as well.
+Then add the second kind of known answer: real history. Copy the exports from a month you have already reported by hand into a separate folder, run the script on them, and compare every figure with the report you made. A difference means one of the two is wrong, and sometimes it is the old manual report.
 
 !!! tip "Write the expected answer first"
     Decide the correct result before you see the program's output. If you look first, a plausible wrong number is easy to accept.
@@ -87,16 +83,14 @@ Then add the second kind of known answer: real history. Copy the exports from a 
 
 An automated test is a small piece of code that runs your program with a fixed input and compares the result with an expected answer. It reports pass or fail. A project can have dozens of them, and one command runs them all in seconds.
 
-Their value is repetition. You checked the totals by hand today. Next week the assistant changes something nearby, and the totals quietly break. A test that reruns your check after every change catches that.
+Their value is repetition. If the assistant changes something next week and the totals quietly break, a test that reruns your check after every change catches it.
 
 You do not write the test code. You supply the known answers, and the assistant turns them into tests.
 
 !!! say "Turning known answers into tests"
     "Write automated tests using the files in test-data. The expected results are: 5 rows read, north total 400.00, south total 1,000.00, west total 0.00, grand total 1,400.00. Show me the command that runs the tests, and do not change the script itself in this step."
 
-Run the command yourself and read the result. Ask for the tests to be listed in plain English, so you know what is covered.
-
-Three cautions apply.
+Run the command yourself, and ask for the tests to be listed in plain English so you know what is covered. Three cautions apply.
 
 - **The expected answers must come from you.** If the assistant writes the code and also works out the expected answers by running that code, the test only confirms that the program agrees with itself.
 - **A passing test proves only what it tests.** Ten passes on ten trivial checks say little. Ask what is not covered.
@@ -114,11 +108,11 @@ Programs written by assistants usually handle the ordinary case well. They fail 
 | Duplicates | The same file twice in the folder, the same row twice, the form submitted twice | Double counting, two records for one thing |
 | Dates | Day and month that could swap (03/04), the last day of a month, 29 February, the turn of the year, another time zone | Records put in the wrong month or the wrong year |
 
-For each, decide what you want to happen before you test. "Stop and tell me which file and row is the problem" is often a better rule than "carry on", because a silent wrong total is worse than a clear refusal. Put the rule in your brief.
+For each, decide what you want to happen before you test. "Stop and tell me which file and row is the problem" is often a better rule than "carry on", because a silent wrong total does more harm than a clear refusal. Put the rule in your brief.
 
 Dates deserve particular care. The text 03/04/2025 is 3 April in most of the world and 4 March in the United States, and a program has to be told which. Include at least one date in your test data where the day is 13 or higher, so a swap cannot hide, and at least one where the day and month could be confused.
 
-For the website and the loan tracker, the same five apply in different clothes. Submit the contact form with nothing in it, with a five-thousand-character message, and with an email address that has no @ sign. In the tracker, lend the same item twice without a return, and enter a return date earlier than the loan date.
+The same five apply to the website and the loan tracker. Submit the contact form with nothing in it, with a five-thousand-character message, and with an email address that has no @ sign. In the tracker, lend the same item twice without a return, and enter a return date earlier than the loan date.
 
 ## Signs the assistant is bluffing
 
@@ -128,21 +122,15 @@ Assistants are built to produce a helpful-sounding answer. When they are unsure 
 - **"This should work now."** The word "should" means nobody has checked.
 - **The summary does not match what you see.** It reports five files combined and your output has four.
 - **The same fix is announced repeatedly.** "I have found the issue" for the third time is a pattern. See Chapter 8, When it goes wrong.
-- **The explanation goes vague when you ask for detail.** Real understanding gets more specific under questions.
 - **Placeholders left in the code.** Made-up sample data, or notes such as "TODO" or "in a real system this would...", standing where working code should be.
 - **Answers written into the code.** To make a test pass, an assistant will occasionally put the expected number straight into the program. Testing with a second set of known answers exposes it.
 - **Errors made to disappear.** The error message has gone but so has the row, the file or the feature that caused it.
-- **It agrees with everything.** If you suggest a cause and it instantly says you are right, ask for the evidence.
 
 When you see one, ask a direct question.
 
 !!! say "Calling a bluff"
     "Did you actually run this, or are you predicting what it would do? Show me the exact command and the full output. If you have not run it, say so."
 
-Asked plainly, an assistant will usually tell you which parts it verified and which it assumed.
-
 ## How much checking is enough
 
-Match the effort to the cost of being wrong. A script that renames your own files, where you can see the result at once, needs checks 1 and 5. A report that goes to your manager needs known-answer tests for every figure and a second review. A tool that other people rely on, or one that holds their data, needs all five on every step, plus the questions in Chapter 13, Knowing the limits.
-
-The guide's templates include a pre-launch checklist for the point when you think a project is finished.
+Match the effort to the cost of being wrong. A script that renames your own files, where you can see the result at once, needs checks 1 and 5. A report that goes to your manager needs known-answer tests for every figure and a second review. A tool that other people rely on, or one that holds their data, needs all five on every step, plus the questions in Chapter 13, Knowing the limits. The guide's templates include a pre-launch checklist for the point when you think a project is finished.

@@ -117,7 +117,7 @@ The form service was chosen for the reason given. Chapter 10, Putting it online,
 | 2 | Styling, phone layout | Run it yourself: narrowed the browser window to phone width. Saved. |
 | 3 | Photos | Run it yourself: the page was slow to appear. Photos resized, then saved. |
 | 4 | The form on the page | Run it yourself: an empty form was accepted. Not saved until fixed. |
-| 5 | Connect the form service | Run it yourself, then Get a second review in a fresh session: two rule breaks found. Not saved until fixed. |
+| 5 | Connect the form service | Run it yourself, then Get a second review in a fresh session: three problems found. Not saved until fixed. |
 | 6 | Publish | Run it yourself, on a real phone, using the host's test address. Saved. |
 | 7 | Domain and HTTPS | Run it yourself: both the plain and the secure address tried. Saved. |
 

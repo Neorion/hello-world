@@ -7,9 +7,9 @@ Git records versions of your project so that you can always get back to one that
 
 An AI assistant can change twenty files in a minute. Most of the time that is what you asked for. Sometimes it breaks something that worked an hour ago, and you cannot tell which change did it.
 
-Git solves this. It keeps a history of your project as a series of commits. A commit is a snapshot of every tracked file at one moment, with a short message saying what changed. A project folder that git is tracking is called a repository.
+Git keeps a history of your project as a series of commits. A commit is a snapshot of every tracked file at one moment, with a short message saying what changed. A project folder that git is tracking is called a repository.
 
-With commits in place, you can see exactly what has changed since the last one, throw away changes you do not want, and look at how the project was at any earlier point. This is the "Save" step of the loop from Chapter 5, The loop: how to work with a coding assistant.
+Making a commit is the "Save" step of the loop from Chapter 5, The loop: how to work with a coding assistant.
 
 Git runs on your own computer and needs no account. Installing it is covered in Chapter 2, Choosing a tool and setting up.
 
@@ -63,7 +63,7 @@ git diff
 git log --oneline
 ```
 
-`git diff` shows removed lines with a minus sign and added lines with a plus sign. It does not show brand-new files; `git status` lists those. You do not need to understand the code to get value from a diff. You can see how many files were touched and whether they are the ones you expected. If the output fills the screen and stops, press `q` to leave it.
+`git diff` shows removed lines with a minus sign and added lines with a plus sign. It does not show brand-new files; `git status` lists those. Without reading the code, you can still see how many files were touched and whether they are the ones you expected. If the output fills the screen and stops, press `q` to leave it.
 
 `git log --oneline` gives each commit a short code of letters and numbers followed by its message. The code is how you refer to that commit later.
 
@@ -98,7 +98,7 @@ To reverse a step you have already committed, the safe command is `git revert`. 
 git revert --no-edit HEAD
 ```
 
-`HEAD` is git's name for the most recent commit. For anything further back, describe what you want to your assistant in plain words, such as "return the project to how it was at commit a1b2c3d, without losing the history", and ask it to explain the commands before running them.
+`HEAD` is git's name for the most recent commit. Run this only when `git status` shows no uncommitted changes. For anything further back, describe what you want to your assistant in plain words, such as "return the project to how it was at commit a1b2c3d, without losing the history", and ask it to explain the commands before running them.
 
 ## Branches, if you want them
 
@@ -114,14 +114,14 @@ This creates a branch called `try-new-layout` and moves you onto it. Work and co
 git switch main
 ```
 
-If the experiment worked, `git merge try-new-layout` brings its commits into the main line. If it did not, leave the branch where it is. An unused branch does no harm.
+If the experiment worked, `git merge try-new-layout` brings its commits into the main line. If it did not, leave the branch where it is; it does no harm.
 
 ## Letting the assistant run git
 
 A coding agent, the kind of tool that runs commands in your project folder, can run all of these for you. That is fine, and often convenient, with three rules.
 
 - **You decide when to commit.** The assistant commits after you have checked the step, and only then.
-- **You can still do it yourself.** Run `git status` and `git log --oneline` by hand now and then, so you know where things stand.
+- **You look for yourself.** Run `git status` by hand now and then, so you know where things stand.
 - **Some commands need your explicit approval.** The ones below can destroy work.
 
 | Command | Why to be careful |
@@ -144,9 +144,8 @@ A commit message is a note to yourself in three months. Write what changed, in p
 |---|---|
 | `update` | `Add category totals to the summary sheet` |
 | `fix` | `Fix amounts with commas being read as text` |
-| `more changes` | `Contact form: show an error when email is blank` |
 
-If you cannot describe a commit in one line, the step was probably too big. Your assistant can draft messages. Read them, because it sometimes describes what it meant to do when the change itself did something different.
+If you cannot describe a commit in one line, the step was probably too big. Your assistant can draft messages, and you should read them before accepting.
 
 ## A remote copy as backup
 
@@ -164,7 +163,7 @@ Replace `main` with your branch name if it differs. After that, a plain `git pus
 !!! warn "Private does not mean yours alone"
     A private repository still sits on another company's servers. If the project belongs to your employer or contains their data, check their rules before you push it anywhere. Chapter 9, Secrets, safety and money, covers this.
 
-A remote backs up what you have committed and pushed. It does not back up files that git is told to ignore, or data stored in a database (an organised store of records). Those need their own backup.
+A remote holds only what you have committed and pushed. Files that git is told to ignore, and data in a database (an organised store of records), need their own backup.
 
 ## What not to commit
 
