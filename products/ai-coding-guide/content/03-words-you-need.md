@@ -5,10 +5,7 @@ Your assistant will use technical words from its first reply. This chapter expla
 
 ## How to use this chapter
 
-Read it through once without trying to memorise anything. Come back when a word stops you. The Glossary at the end of the guide lists these terms and more in alphabetical order.
-
-!!! say "When the assistant uses a word you do not know"
-    "You used the word 'endpoint'. Explain it in one or two plain sentences, with an example from this project, and then carry on."
+Read it through once without trying to memorise anything, and come back when a word stops you. The Glossary at the end of the guide lists these terms and more in alphabetical order. When the assistant uses a word that is in neither place, ask it; prompt 25 in Chapter 12, Prompts you can copy, has the wording.
 
 ## Files and folders
 
@@ -27,7 +24,7 @@ Read it through once without trying to memorise anything. Come back when a word 
 - **Working directory.** The folder the terminal is currently "in". Commands act on this folder unless told otherwise, so many puzzling errors come from being in the wrong one.
 
 !!! tip "Two commands worth knowing"
-    `cd` followed by a folder name moves the terminal into that folder. `pwd` prints the folder you are in on macOS and Linux; on Windows, ask your assistant for the equivalent in your terminal.
+    `cd` followed by a folder name moves the terminal into that folder. `pwd` prints the folder you are in. It works on macOS, on Linux and in Windows PowerShell; in the older Windows Command Prompt, type `cd` on its own.
 
 ## Code and languages
 
@@ -72,7 +69,7 @@ A one-page website with no form can be front end only. The equipment loan tracke
 ## Running and deploying
 
 - **Run.** To start a program so that it does its work.
-- **Local (localhost).** "Running locally" means running on your own computer, where only you can reach it. A web app running locally appears in your browser at an address beginning with `localhost`, often followed by a colon and a number.
+- **Local (localhost).** "Running locally" means running on your own computer, where normally only you can reach it. A web app running locally appears in your browser at an address beginning with `localhost`, often followed by a colon and a number.
 - **Build.** A step some projects need, which turns the code you edit into the files that actually get served or run. Your assistant will tell you if yours has one.
 - **Deploy.** To put a program on a server so that other people can use it.
 - **Hosting.** The service that provides that server and keeps it running.
@@ -88,21 +85,3 @@ Chapter 10, Putting it online, covers deploying, hosting and domains.
 - **.env file.** A plain text file in the project folder that holds environment variables for that project. It must never be committed to git or pasted into a chat.
 
 Chapter 9, Secrets, safety and money, explains how to handle all four safely.
-
-## Putting the words together
-
-Here is how an assistant might describe the first step of the equipment loan tracker. Every technical word in it is defined above.
-
-```text
-I'll create a new repository in your project folder and add
-a back end in Python with a SQLite database. That needs one
-dependency, which I'll install with the package manager and
-record in requirements.txt. The app's secret key will go in a
-.env file as an environment variable, and I'll make sure git
-ignores that file. Then I'll run the app locally so you can
-open it in your browser, and commit once you've checked it.
-```
-
-In plain English: it will set up save points, write the behind-the-scenes part of the app in Python, store the data in a single file, install one piece of borrowed code and note it down, keep a private value out of the code, start the app on your computer for you to look at, and make a save point when you are satisfied.
-
-If you can follow that paragraph, you have the vocabulary for the rest of the guide.

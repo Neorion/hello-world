@@ -43,7 +43,7 @@ Put these together before the first conversation.
 - [ ] A note of what data the tool holds, where, and how it is backed up.
 
 !!! warn "Do not email the secrets"
-    List the secrets the project needs by name, and leave the values out of every document and message. Pass the values over through a password manager's sharing feature or another channel the developer suggests, and replace them with new ones once the handover is complete.
+    List the secrets (passwords and keys) the project needs by name, and leave the values out of every document and message. Pass the values over through a password manager's sharing feature or another channel the developer suggests, and replace them with new ones once the handover is complete.
 
 Tell the developer plainly that the code was written with an AI assistant and that you cannot read it. It tells them where to look hardest. Then say what you want from them: a review before launch, taking over one risky part, or owning the whole thing.
 
@@ -57,6 +57,7 @@ Software that nobody changes still stops working, because the things around it c
 | Job | When |
 |---|---|
 | Run the tool and check one result against a figure you can verify | Each time you use a script. Monthly for anything online. |
+| Use an online tool once as a visitor would, and read the host's logs for repeated errors | Monthly |
 | Apply security updates to dependencies, one small step at a time | When your tools or host warn you, and at least every few months for anything online |
 | Check backups exist, and restore one | Monthly check. Restore once or twice a year. |
 | Renew the domain and paid plans. Check bills against your limits. | As they fall due |

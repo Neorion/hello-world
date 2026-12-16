@@ -39,12 +39,13 @@ Chapter 4 of the guide explains each part and shows a finished example.
 (Who will use it, how many people, how often, and on what kind of device?)
 
 ## Inputs
-(What goes in? Files, forms, typed text. Say the format, where it comes
-from, and give a small real example if you can.)
+(What goes in? Files, forms, typed text. Say the format and where it comes
+from, and give a few sample lines with anything private replaced by made-up
+values.)
 
 ## Outputs
-(What comes out? A file, a page, an email. Describe exactly what it should
-contain and what it should look like.)
+(What comes out? A file, a page, an email. Give its name and where it is
+saved, and describe exactly what it should contain.)
 
 ## Rules
 (The things it must always or never do. How to treat blanks, duplicates,
@@ -110,11 +111,14 @@ Keep it to one page. Never put passwords or keys in this file.
 - Never write passwords, keys or other secrets into code or into files that
   are saved in git. Tell me where they should go.
 - Use made-up data for testing, never real personal data.
+- Do not open real data files or the file that holds secrets. I will run
+  real data myself and tell you the result.
 
 ## Saving
-- Commit only when I say the step has passed my check.
+- Commit only when I say the step has passed my check. Tick the step in
+  plan.md first, so the tick is part of the commit.
 - Write commit messages that say what changed in plain English.
-- At the end of a session, update plan.md.
+- At the end of a session, update plan.md and commit it.
 
 ## To run and test
 (Ask the assistant to fill in the exact commands for this project.)
@@ -138,7 +142,7 @@ CHECKLIST = [
     ("Secrets and data", [
         "No passwords or keys appear in the code or in git history.",
         "Secrets are kept in environment variables or the hosting service's secrets settings.",
-        "The file holding local secrets is listed in .gitignore.",
+        "The file holding local secrets is listed in .gitignore and was never committed.",
         "It holds no personal data it does not need, and I know who can see what it does hold.",
         "If it uses my employer's data or was built in work time, I have checked that this is allowed.",
     ]),
@@ -203,7 +207,7 @@ li { margin-bottom: 1.2mm; }
 <div class="p"><b>Check</b>Explain in plain English what you changed and why. List anything you were unsure about or assumed.</div>
 <div class="p"><b>Second review</b>(In a fresh session.) Review this project against brief.md. List anything that does not do what the brief says, and any risk to data or secrets. Do not change anything.</div>
 <div class="p"><b>Fix</b>I expected X and got Y. Here is the full error message. Before changing anything, tell me what you think the cause is.</div>
-<div class="p"><b>Save</b>The step passed my check. Commit it with a message that says what changed, and update plan.md.</div>
+<div class="p"><b>Save</b>The step passed my check. Tick it in plan.md, then commit with a message that says what changed.</div>
 <div class="p"><b>Before anything risky</b>Before you run that, tell me what it will do, what it could delete or change, and how to undo it.</div>
 </div></div>
 <p class="foot">Never paste a password or key into a chat or into code. Never test with real personal data. If it will take payments, hold sensitive data, or matter to safety, get a professional to review it first.</p>

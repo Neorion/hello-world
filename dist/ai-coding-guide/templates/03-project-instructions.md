@@ -24,11 +24,14 @@ Keep it to one page. Never put passwords or keys in this file.
 - Never write passwords, keys or other secrets into code or into files that
   are saved in git. Tell me where they should go.
 - Use made-up data for testing, never real personal data.
+- Do not open real data files or the file that holds secrets. I will run
+  real data myself and tell you the result.
 
 ## Saving
-- Commit only when I say the step has passed my check.
+- Commit only when I say the step has passed my check. Tick the step in
+  plan.md first, so the tick is part of the commit.
 - Write commit messages that say what changed in plain English.
-- At the end of a session, update plan.md.
+- At the end of a session, update plan.md and commit it.
 
 ## To run and test
 (Ask the assistant to fill in the exact commands for this project.)

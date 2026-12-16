@@ -11,7 +11,7 @@ Hosting means renting space on a computer that is always switched on and connect
 - **A tool for a few colleagues in one office** may not need it either. Ask your IT team whether a computer on the office network would do.
 - **A public website, or a web app people use from different places,** does need hosting.
 
-If the answer is no, stop here. A script that lives in a folder, is saved with git and has a remote copy as a backup (see Chapter 6, Git: your undo button) is a finished project.
+If the answer is no, stop here. A script that lives in a folder, is saved with git (the tool that records versions of a project) and has a remote copy as a backup (see Chapter 6, Git: your undo button) is a finished project.
 
 !!! warn "At work, ask before you publish"
     Putting a company tool or company data on a hosting account you opened yourself can break your employer's rules, even with good intentions. Chapter 9, Secrets, safety and money, covers this.
@@ -20,29 +20,21 @@ If the answer is no, stop here. A script that lives in a folder, is saved with g
 
 Hosting companies and their plans change often, so this guide describes the three kinds and leaves the names out. Your assistant can list current options for each.
 
-| Kind | What it is | Fits |
-|---|---|---|
-| Static site hosting | Stores your files and sends them to visitors unchanged. No program of yours runs on the host. | The one-page website. Any site made of pages, styles and images. |
-| App platform | Runs your program for you. You hand over the code, and the platform installs what it needs and keeps it running. | The equipment loan tracker. Anything with a login or a database. |
-| Your own server | A rented computer you control completely, and must look after completely. | Rarely a first project. |
-
 ### Static site hosting
 
-A static site is a set of files that is the same for every visitor: pages written in HTML (the language of web pages), styles and images. It is the simplest and safest kind of hosting, because no program of yours is running that could crash or be broken into. Many static hosts publish a new version each time you send a commit, a saved snapshot, to your remote repository (the online copy of your project), which makes publishing part of the loop.
+A static site is a set of files that is the same for every visitor: pages written in HTML (the language of web pages), styles and images. It fits the one-page website and is the simplest and safest kind of hosting, because no program of yours is running that could crash or be broken into. Many static hosts publish a new version each time you send a commit, a saved snapshot, to your remote repository (the online copy of your project), which makes publishing part of the loop.
 
 A static site cannot receive a contact form by itself, because nothing on the host is running to catch the message. The usual answers are a form service, a third party that receives each message and emails it to you, or a form feature that some static hosts include. Chapter 11, Three worked projects, shows this choice being made.
 
 ### App platform
 
-An app platform runs your back end, the part of an app that runs on a server and talks to the database. You connect the platform to your repository, tell it the command that starts your app, and enter your secrets on its settings page as environment variables (named settings kept outside your code). The platform looks after the server, its security updates and usually HTTPS.
+An app platform runs your back end, the part of an app that runs on a server and talks to the database. It fits the equipment loan tracker and anything else with a login or a database. You connect the platform to your repository, tell it the command that starts your app, and enter your secrets (passwords and keys) on its settings page as environment variables (named settings kept outside your code). The platform looks after the server, its security updates and usually HTTPS.
 
-One detail catches many first projects. On some app platforms, files your app writes while it runs are wiped each time a new version is published or the app restarts. If your database is a single file in the project folder, as it is with SQLite, your data can vanish at the next update. Before you choose a platform, ask your assistant where that file will live and whether it survives a restart or a new version. The platform may offer permanent storage you can attach, or a separate database service.
+One detail is easy to miss. On some app platforms, files your app writes while it runs are wiped each time a new version is published or the app restarts. If your database is a single file in the project folder, as it is with SQLite, a simple database that keeps everything in one file, your data can vanish at the next update. Before you choose a platform, ask your assistant where that file will live and whether it survives a restart or a new version. The platform may offer permanent storage you can attach, or a separate database service.
 
 ### Your own server
 
 Renting your own server gives the most control. In exchange you take on the jobs the other two kinds do for you: security updates, the firewall (the filter that decides which connections are let in), HTTPS, backups, and restarting the app after a crash. For a first project, choose one of the other two kinds unless you have a specific reason and someone experienced to call.
-
-An app builder, one of the four kinds of tool in Chapter 2, Choosing a tool and setting up, hosts what it builds for you. Find out early whether you can export your code and data, so that you can move if the service changes or closes.
 
 ## A domain name
 
@@ -54,7 +46,7 @@ A domain is the name people type to reach your site. You rent it by the year fro
 
 ## HTTPS
 
-HTTPS is the encrypted form of the connection between a visitor's browser and your site, shown by the padlock in the address bar. Without it, anything a visitor types, including passwords and contact form messages, can be read along the way, and browsers warn people that the site is not secure.
+HTTPS is the encrypted form of the connection between a visitor's browser and your site. The address begins with `https://`. Without it, anything a visitor types, including passwords and contact form messages, can be read along the way, and browsers warn people that the site is not secure.
 
 Static hosts and app platforms usually set up HTTPS for you, on your own domain as well, and renew the certificate (the file that proves the site is yours) automatically. Your part is to check: open the site with `https://` at the front, then confirm that the plain `http://` address sends you on to the secure one. On your own server, HTTPS is a job you do yourself.
 
@@ -62,29 +54,22 @@ Static hosts and app platforms usually set up HTTPS for you, on your own domain 
 
 A backup is a copy kept somewhere else that you can restore from. Git and your remote repository already back up your code. They do not back up your data. The records in the database and any files people upload live on the host, outside the repository, and should stay out of it.
 
-- Find out whether your host backs up the database, how often, and how long it keeps the copies. If it does not, ask your assistant to help you schedule a copy to a different place.
+- Find out whether your host backs up the database, how often, and how long it keeps the copies. If it does not, ask your assistant to help you schedule a copy to a different place, made with the database's own backup command so that the copy is complete.
 - Keep at least one copy away from the host, so that losing the account does not lose both the app and its backups.
 - Practise a restore once. Until you have restored from a backup, you do not know that it works.
 - A backup holds everything the database does, including personal details. Protect it as carefully as the live data.
 
 ## Keeping it running
 
-Something online needs a little regular attention. Put a monthly reminder in your calendar.
-
-- [ ] Open the site and use its main feature once, as a visitor would.
-- [ ] Look at the host's logs (its running record of what happened) for repeated errors.
-- [ ] Compare the bill and usage figures with the spending limit you set.
-- [ ] Confirm that the latest backup exists and is recent.
-- [ ] Check renewal dates for the domain and any paid plans.
-- [ ] Ask your assistant whether any dependencies (other people's code that yours relies on) have security updates, and apply them one small step at a time using the loop.
+Something online needs a little regular attention: using it once as a visitor would, reading the host's logs (its running record of what happened) for repeated errors, and checking bills, backups, renewals and security updates. Put a monthly reminder in your calendar. The table under Maintenance in Chapter 13, Knowing the limits, lists the jobs.
 
 ## When strangers can reach it
 
-On your own computer, the only person who can try things is you. Online, anyone can, and so can automated programs that work through addresses across the internet looking for weak spots. A small or new site is not overlooked. A public tool has to behave when it is used wrongly on purpose, as well as when it is used properly.
+On your own computer, the only person who can try things is you. Online, anyone can, and so can automated programs that work through addresses across the internet looking for weak spots. Small and new sites are probed like any other. A public tool has to behave when it is used wrongly on purpose, as well as when it is used properly.
 
 | Once it is public | What to do about it |
 |---|---|
-| Anyone can type any address, including pages meant for logged-in users | Test every private page while logged out. Chapter 11 shows this going wrong. |
+| Anyone can type any address, including pages meant for logged-in users | Test every private page while logged out. Chapter 11, Three worked projects, shows this going wrong. |
 | Anyone can send any input: empty, enormous or deliberately malformed | Check input on the server, since checks in the browser can be bypassed. |
 | Forms attract automated spam | Add spam protection and keep email addresses out of the page's code. |
 | Usage can cost money | Set spending limits and alerts on every paid service. |

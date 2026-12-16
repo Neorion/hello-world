@@ -5,14 +5,14 @@ Things will break, as they do in all software work. Most breakages are fixed qui
 
 ## Reading an error message
 
-An error message is the program telling you where it stopped and why. You do not need to understand all of it. Find three things: what kind of error, in which file, on which line.
+An error message is the program telling you where it stopped and why. You do not need to understand all of it. Find the kind of error, the file and the line.
 
 Here is a typical one from a Python script.
 
 ```text
 Traceback (most recent call last):
   File "report.py", line 42, in <module>
-    total = total + float(row["amount"])
+    total = total + float(row["Amount"])
 ValueError: could not convert string to float: '1,200.00'
 ```
 
@@ -22,7 +22,7 @@ Read it from the bottom up.
 - **The lines above say where.** The file is `report.py` and the line is 42. The text beneath shows the line of code that was running.
 - **Longer messages list several files.** This list is called a traceback or stack trace: the chain of steps that led to the failure. Look for the names of your own files among them. Lines that mention folders of installed libraries (other people's code your project uses) are seldom where the fault lies.
 
-Other languages lay this out differently, and some put the important line first. The same three questions apply.
+Other languages lay this out differently, and some put the important line first. The same questions apply.
 
 ### Errors you will meet often
 
@@ -50,15 +50,14 @@ The assistant cannot see your screen. The quality of its fix depends on what you
 Copy the whole error; retyping it from memory loses the detail that matters. If the output is hundreds of lines long, paste the first twenty and the last forty and say that you trimmed it.
 
 !!! warn "Check before you paste"
-    Error messages and log files can contain passwords, keys, customer names and email addresses. Read what you are about to paste and replace anything sensitive with a placeholder such as `REMOVED`. Chapter 9, Secrets, safety and money, explains why.
+    Error messages and log files (the running records a program writes) can contain passwords, keys, customer names and email addresses. Read what you are about to paste and replace anything sensitive with a placeholder such as `REMOVED`. Chapter 9, Secrets, safety and money, explains why.
 
-!!! say "Reporting an error"
-    "I ran `python report.py` in the project folder. I expected a summary file in the output folder. It stopped with the error below and no file was created. It worked before the last step, which added category totals. Explain what the error means and what you think the cause is before you change anything."
+Prompt 20 in Chapter 12, Prompts you can copy, turns that list into a message, and asks for the meaning and the likely cause before anything is changed.
 
 For a wrong result with no error, give one specific case.
 
 !!! say "Reporting a wrong result"
-    "The script runs without errors but the total for the south file is wrong. The file has two rows, 1,200.00 and -200.00, so the total should be 1,000.00. The summary shows 1,400.00. Do not change anything yet. Tell me how the script handles negative amounts."
+    "The script runs without errors but the total for the south file is wrong. The file has two rows, 1,200.00 and -200.00, so the total should be 1,000.00. The summary shows 1,200.00. Do not change anything yet. Tell me how the script handles negative amounts."
 
 For a problem you can only see, such as a page laid out wrongly, say which page and which browser, and attach a screenshot if your tool accepts one. For a web page, also ask the assistant how to open the browser's developer console, a panel that lists errors from the page, and paste what it shows.
 
@@ -82,14 +81,16 @@ Set yourself a rule: after two failed fixes for the same problem, stop asking fo
 
 ### Exit 1. Go back to the last save
 
-This is why you commit after every working step. A commit is a saved snapshot in git, the version tool from Chapter 6, Git: your undo button. Returning to the last one puts the project back in a state you know worked.
+This is why you commit after every working step. A commit is a saved snapshot of the project, made with git as Chapter 6, Git: your undo button, describes. Returning to the last one puts the project's tracked files back in a state you know worked.
 
 ```bash
 git status
 git restore .
 ```
 
-Read the `git status` list first, because restore permanently discards the uncommitted changes it shows. Chapter 6 covers the details, including new files, which restore leaves in place.
+Read the `git status` list first, because restore permanently discards the uncommitted changes it shows. Chapter 6, Git: your undo button, covers the details.
+
+Git does not put everything back. New files stay where they are, installed libraries stay installed, and a database file that git ignores keeps whatever the failed step did to it. For a project with a database, such as the loan tracker, copy the database file before any step that changes its structure, and put the copy back if you return to the last save.
 
 You lose the broken step and the attempted fixes, which is one small step's worth of work.
 
@@ -99,14 +100,13 @@ If the step failed once, a second identical attempt will probably fail too. Cut 
 
 ### Exit 3. Start a fresh session
 
-Close the conversation and open a new one. Give it the brief, the plan and a short, neutral account of the problem: what you want, what happens, and the error. Leave out the previous session's theories. A new session often sees at once what the old one kept walking past.
+Close the conversation and open a new one. Give it the brief, the plan and a short, neutral account of the problem: what you want, what happens, and the error. Leave out the previous session's theories. A new session starts without the old one's wrong theories.
 
 ### Exit 4. Try a different approach
 
 Some problems persist because the chosen route is a poor one: an awkward library, a service that does not do what the assistant assumed, a design that is more complicated than the job needs.
 
-!!! say "Asking for another route"
-    "We have tried twice to fix this and it still fails. Stop trying to repair the current approach. Give me two or three different ways to achieve the same result, with the simplest first, and say what each would cost in time and complexity."
+Ask the assistant to stop repairing the current approach and to set out two or three different ways to reach the same result, simplest first. Prompt 22 in Chapter 12, Prompts you can copy, does this in one message.
 
 Also ask whether you need the feature at all. For a small tool, dropping it or doing that part by hand is a reasonable answer.
 
@@ -116,13 +116,11 @@ Most trouble falls into a short list. Knowing the pattern tells you which respon
 
 | Pattern | What it looks like | What to do |
 |---|---|---|
-| Invented feature | The code uses a function or option the library never had, and the error says so | Tell the assistant the exact error and ask it to check the library's documentation before trying again |
+| Invented feature | The code uses a function (a named piece of code) or option the library never had, and the error says so | Tell the assistant the exact error and ask it to check the library's documentation before trying again |
 | Out-of-date instructions | The steps for an outside service do not match what you see on its website | Describe what you see on screen and ask the assistant to work from that |
 | Whack-a-mole | Each fix breaks something else | Go back to the last save, then take smaller steps with a test for each |
 | Scope creep | The assistant rewrites or "improves" things you did not mention | Restore, then repeat the request with "change nothing else" |
-| Hidden error | The message disappears, and so does part of the output | Ask whether any errors are being caught and ignored, and ask for them to be shown |
-| Lost thread | In a long session it forgets rules or undoes earlier decisions | Start a fresh session, as described in Chapter 5, The loop: how to work with a coding assistant |
-| Works here, fails there | Fine on your computer, broken on a colleague's or online | Something differs between the two places: files, settings or installed versions. See Chapter 10, Putting it online |
+| Works here, fails there | Fine on your computer, broken on a colleague's or online | Something differs between the two places. Ask the assistant to compare them: the installed libraries and their versions, the runtime version, settings such as environment variables, and files that exist in one place only |
 
 ## When to stop
 

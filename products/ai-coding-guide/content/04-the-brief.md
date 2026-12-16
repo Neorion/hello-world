@@ -7,19 +7,11 @@ A brief is a one-page description of what you want built, written before any cod
 
 Chapter 1, What AI coding tools can and cannot do, made the point that the assistant knows only what it is shown. Whatever you leave out, it fills in with a guess, and it does not tell you which parts were guesses. A brief replaces those guesses with your decisions.
 
-It also gives every new session the same starting point, and it tells you when to stop, because it says what "finished" means.
+It also gives every new session (each fresh conversation with the assistant) the same starting point, and it tells you when to stop, because it says what "finished" means.
 
 ## The seven parts
 
-| Part | The question it answers |
-|---|---|
-| Purpose | What problem does this solve, and for whom? |
-| Users | Who will use it, how often, and on what? |
-| Inputs | What goes in, and exactly what does it look like? |
-| Outputs | What comes out, in what form, and where does it go? |
-| Rules | What must always or never happen? |
-| Not included | What are you deliberately leaving out? |
-| Done when | What will you check to know it is finished? |
+The parts are Purpose, Users, Inputs, Outputs, Rules, Not included and Done when.
 
 ### Purpose
 
@@ -31,7 +23,7 @@ Say who will use the tool, how many of them, how often, and on what device. "Me,
 
 ### Inputs
 
-List everything the tool takes in: files, typed entries, data from another system. Be exact about format. For a file, give the column names and show a few real lines, with anything private replaced by made-up values. This is the part people skip, and it causes the most rework.
+List everything the tool takes in: files, typed entries, data from another system. Be exact about format. For a file, give the column names and show a few real lines, with anything private replaced by made-up values. This part is easy to skip, and skipping it causes a great deal of rework.
 
 ### Outputs
 
@@ -51,7 +43,7 @@ List the checks that would satisfy you. Each should be something you can do and 
 
 ## A complete brief
 
-This is the brief for the first worked project, the monthly report script. A shop with three branches exports its sales each month as CSV files, which are plain text tables, and somebody builds a summary by hand. Chapter 11, Three worked projects, follows this brief through to a finished script.
+This is the brief for the first worked project, the monthly report script. A script is a small program that does one job when you run it. A shop with three branches exports its sales each month as CSV files, which are plain text tables, and somebody builds a summary by hand in a spreadsheet file (the `.xlsx` kind). Chapter 11, Three worked projects, follows this brief through to a finished script.
 
 ```text
 PROJECT BRIEF: Monthly sales report
@@ -72,12 +64,18 @@ INPUTS
 - Every file has the same columns, in this order:
   Date, Branch, Category, Amount, Salesperson
 - Date is day/month/year, for example 05/03/2025 is 5 March.
-- Amount has two decimal places and no dollar sign.
+- Amount has two decimal places and no dollar sign. Amounts
+  of 1,000 or more have a comma and sit in double quotes.
 - Salesperson is sometimes blank. That is normal.
+- Two sample rows, with the name made up:
+  05/03/2025,North,Plants,24.50,J Citizen
+  06/03/2025,North,Tools,"1,200.00",
 - March's three exports are in the folder exports/march.
+  I run those myself. Made-up files are in test-data.
 
 OUTPUTS
-- One spreadsheet file (.xlsx) with three sheets.
+- One spreadsheet file with three sheets, saved as
+  output/march-summary.xlsx.
 - Sheet 1: totals by branch and category.
 - Sheet 2: totals by week.
 - Sheet 3: every row left out, with the reason.
@@ -88,6 +86,11 @@ RULES
 - List every row that is left out. Drop nothing silently.
 - If a date does not fit day/month/year, stop and say which
   file and row. Do not guess.
+- A negative Amount is a refund and is subtracted.
+- Weeks run Monday to Sunday. The first and last weeks of
+  a month can be part weeks.
+- The exports hold real figures and staff names. Do not
+  open or read anything in exports. Build with test-data.
 
 NOT INCLUDED
 - Charts.
@@ -95,14 +98,17 @@ NOT INCLUDED
 - Connecting to the till system.
 
 DONE WHEN
-- One command, run on March's exports, gives the spreadsheet.
+- One command, run by me on March's exports, gives the
+  spreadsheet.
 - Every total matches the March report I made by hand, to
   the cent. The grand total is 48,210.50. Branch and category
   totals are in march-by-hand.txt.
 - Weekly totals add up to the grand total.
 ```
 
-Three things make it work. The inputs are exact enough that the assistant does not have to guess a column name or a date format. The rules settle the awkward cases in advance. The "Done when" part contains figures worked out by hand, so there is a fixed target that does not depend on the assistant's word.
+The inputs are exact enough that the assistant does not have to guess a column name or a date format. The rules settle the awkward cases in advance. The "Done when" part contains figures worked out by hand, so there is a fixed target that does not depend on the assistant's word.
+
+The exports are real company figures with staff names in them, so the brief keeps them away from the assistant. It builds against made-up files, and you run the real month yourself and compare the totals. Chapter 9, Secrets, safety and money, explains why this matters, at work most of all.
 
 A brief does not guarantee that the assistant follows it. In Chapter 11, Three worked projects, mistakes still get through with this brief in place, and the checks catch them. What the brief does is make the mistakes detectable, because you wrote down what right looks like.
 
@@ -115,7 +121,7 @@ Make me a website for my garden maintenance business with
 a contact form. It should look professional and modern.
 ```
 
-An assistant will build something from this straight away, and it will look plausible. Underneath, it will have invented the services, the area covered, the questions on the form and what happens when someone presses Send. You will then spend the session correcting guesses one at a time.
+An assistant will build something from this straight away, and it will look plausible. Underneath, it will have invented the services, the area covered, the questions on the form and what happens when someone presses Send. Often the form looks right and delivers the message nowhere. You will then spend the session correcting guesses one at a time.
 
 The same request with the seven parts filled in:
 
@@ -145,6 +151,7 @@ RULES
 - The form does not send without a name, a way to reply
   and a message.
 - My email address appears nowhere in the page.
+- A line under the form says what happens to the details.
 - No tracking of visitors.
 
 NOT INCLUDED
@@ -155,14 +162,6 @@ DONE WHEN
 - An empty form is refused with a helpful message.
 - The page is live at our own web address.
 ```
-
-| Missing from the weak brief | What the assistant would have guessed |
-|---|---|
-| Who visits and on what device | A wide desktop layout |
-| The real content | Invented services and placeholder text |
-| Where enquiries go | Often nowhere: a form that looks right and delivers nothing |
-| What to leave out | Extra pages and features you did not ask for |
-| How to tell it is finished | Nothing, so the work has no natural end |
 
 The repaired brief still leaves one decision open: how an enquiry becomes an email. A web page cannot send email on its own. It needs either an outside form service or a small back end, meaning code that runs on a server. You do not have to know the answer in advance. Ask the assistant to set out the options, with the cost and privacy implications of each, when it plans the work. A form also collects personal details, so read Chapter 9, Secrets, safety and money, before it goes live.
 
@@ -177,15 +176,9 @@ Small enough that you can check all of it yourself. Use this test:
 - [ ] If it broke tomorrow, I could go back to doing the job by hand.
 - [ ] The brief fits on one page.
 
-The monthly report script passes every line, which is why it comes first. The website fails two, because the public visits it and its form collects their details. The equipment loan tracker fails several and belongs after you have finished something simpler.
+The monthly report script passes every line, provided the staff names in the exports are kept away from the assistant as its brief requires, which is why it comes first. The website fails two, because the public visits it and its form collects their details. The equipment loan tracker fails several and belongs after you have finished something simpler.
 
-If your idea is too big, cut it down to a first version that still does something useful.
-
-| The idea | A first version |
-|---|---|
-| A system to manage all our equipment | A page listing the items and who has each one |
-| Automate my monthly reporting | Combine the export files into one summary |
-| A booking system for clients | A form that emails me a requested time |
+If your idea is too big, cut it down to a first version that still does something useful. "A booking system for clients" becomes "a form that emails me a requested time".
 
 Put everything you cut under "Not included". It becomes the list for version two.
 
@@ -193,13 +186,8 @@ Put everything you cut under "Not included". It becomes the list for version two
 
 Save the brief as a plain text file in your project folder, with a name such as `brief.md`. The `.md` ending marks a Markdown file, which is plain text with a few simple marks for headings and lists. A project brief template comes with this guide and has the seven headings ready to fill in.
 
-Before any building, have the assistant test the brief for gaps.
-
-!!! say "Asking the assistant to question your brief"
-    "Read brief.md. Do not write any code yet. List anything that is unclear, missing or contradictory, and ask me the questions you would need answered before you could build this. Tell me which assumptions you would otherwise have to make."
+Before any building, have the assistant test the brief for gaps: ask it to read the file, write no code, and list whatever is unclear, missing or contradictory. Prompt 2 in Chapter 12, Prompts you can copy, has the wording.
 
 Answer the questions, add the answers to the brief, and ask once more. When the questions become trivial, the brief is ready.
 
 A brief is allowed to change. When you learn something during building that alters what you want, update the file first and then ask for the change, so that the brief always describes the tool you actually have.
-
-Writing the brief is step 1 of the loop. Chapter 5, The loop: how to work with a coding assistant, takes it from there.

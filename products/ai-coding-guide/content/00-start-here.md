@@ -5,11 +5,11 @@ This guide shows you how to build small, useful software with an AI coding assis
 
 ## What this guide is
 
-AI coding assistants can write working programs from a description in plain English. They write quickly, but they do not know what you need and cannot tell you reliably whether the result is correct. The guide closes that gap with four habits:
+AI coding assistants can write working programs from a description in plain English. They write quickly, but they do not know what you need and cannot tell you reliably whether the result is correct. The guide closes that gap with a small set of habits:
 
 - **Write a brief.** A one-page description of what you want, in seven parts.
 - **Work in the loop.** Five steps you repeat: brief, plan, build one small step, check, save.
-- **Check what you cannot read.** Five checks that tell you whether code works without you having to understand it line by line.
+- **Check what you cannot read.** Five checks that give you evidence that code works, for the cases you test, without your having to read it line by line.
 - **Keep an undo button.** Save points you can return to when a change makes things worse.
 
 Three projects run through the guide as examples: a monthly report script that combines a folder of spreadsheet exports into one summary, a one-page website for a small business with a contact form, and an equipment loan tracker, which is a small internal web app with a login.
@@ -31,7 +31,7 @@ Read Chapters 1 to 9 in order the first time, building a small project of your o
 | Stuck on an error | Chapter 8, When it goes wrong |
 | Looking for words to type | Chapter 12, Prompts you can copy |
 
-The guide comes with templates: a project brief template, a project instructions file, a pre-launch checklist and a prompt card.
+The guide comes with five templates: a brief, a plan, a project instructions file, a pre-launch checklist and a one-page prompt card. The appendix, Using the templates, describes each one.
 
 ## What it will not do
 

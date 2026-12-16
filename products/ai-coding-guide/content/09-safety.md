@@ -25,21 +25,21 @@ api_key = os.environ["MAIL_API_KEY"]
 
 The code contains the name only, so it can be saved or shared without exposing the key. How a `.env` file gets loaded differs by language and tool, so ask your assistant to set it up. Once a project is online, you enter these values in the hosting service's settings; see Chapter 10, Putting it online.
 
-### Four rules
+### Where secrets must never go
 
 - **Never in the code.** If you see a key written inside a code file, ask the assistant to move it to an environment variable.
-- **Never in git.** Git is the version tool from Chapter 6, Git: your undo button. Add `.env` to `.gitignore`, the list of files git leaves out, before your first commit (saved snapshot), so it never enters the project's history.
+- **Never in git.** Git is the tool that saves versions of your project. Add `.env` to `.gitignore`, the list of files git leaves out, before your first commit (saved snapshot), so it never enters the project's history. Chapter 6, Git: your undo button, explains what to do if it was committed first.
 - **Never in the chat.** Do not paste a key or password into a conversation with an assistant. What you type is sent to the provider's servers and may be stored. Put the value in the `.env` file yourself, by hand.
 - **Never in a screenshot, email or shared document.**
 
-A coding agent is the kind of tool that works inside your project folder and runs commands itself. It can usually read any file in that folder, including `.env`. Assume that anything it can read may be sent to the provider. Some tools let you exclude files; ask yours how. In development, use test keys where the service offers them, and keep the keys for anything important out of folders an agent works in.
+A coding agent, which works inside your project folder, can usually read any file in it, including `.env`. Assume that anything it can read may be sent to the provider. Some tools let you exclude files; ask yours how. In development, use test keys where the service offers them, and keep the keys for anything important out of folders an agent works in.
 
 !!! tip "Give each key as little power as possible"
     Many services let you create a key limited to one job, such as sending email. Use a separate key for each project, so cancelling one does not break the others.
 
 ### If a secret leaks
 
-If a key has been pasted into a chat, committed or pushed to a hosting service, act at once, in this order.
+If a key has been pasted into a chat, committed, or pushed (sent) to a repository hosting service, act at once, in this order.
 
 1. Sign in to the service that issued the key and cancel it. This may be called revoking or deleting.
 2. Create a new key and put it in your `.env` file.
@@ -52,26 +52,24 @@ Deleting the key from a file does not make it safe again, because copies remain 
 
 A coding agent acts on your computer with your permissions: it can change and delete files, install software and run commands. Start with the strictest setting, where it asks before every command and every file change. Read each request, and question any you do not understand.
 
-!!! say "Before approving a command"
-    "Before I approve that: what does this command do, which files or systems does it touch, and can it be undone?"
+Prompt 26 in Chapter 12, Prompts you can copy, asks what a command changes, whether it can be undone, and the worst that could happen.
 
-Be wary of any mode that approves everything automatically, because it removes the moment where you can catch a mistake. If you want to use one, first ask your assistant about running the agent in an isolated environment that cannot reach the rest of your computer.
+Be wary of any mode that approves everything automatically, because it removes the moment where you can catch a mistake. If you want to use one, first ask your assistant about running the agent in an isolated environment, often called a sandbox or container: a walled-off space that cannot reach the rest of your computer.
 
 ### Commands to be careful with
 
-Pause on anything in this table and ask for the reason.
+Pause on anything in this table and ask for the reason. The git commands that can destroy work have their own table in Chapter 6, Git: your undo button.
 
 | What you see | What it does | Why to pause |
 |---|---|---|
 | `rm -rf`, `del`, `rmdir`, `Remove-Item -Recurse` | Deletes files and folders | No recycle bin. One wrong path can remove far more than intended |
-| `git reset --hard`, `git clean`, `git push --force` | Discards work or rewrites history | Can destroy changes you have not saved elsewhere |
 | `sudo`, or "run as administrator" | Runs with full control of the computer | Removes the usual protections |
 | A download piped straight into `sh` or `bash` | Fetches a script from the internet and runs it at once | You are running code nobody has looked at |
 | Install commands such as `pip install` or `npm install` | Downloads a package, which is other people's code | A misspelt or invented package name can fetch something malicious |
 | `DROP`, `DELETE`, `TRUNCATE`, or "reset the database" | Removes stored records | Fine on test data, serious on real data |
 | Commands that deploy, publish or send | Puts something in front of other people | Hard to take back |
 
-Three habits limit the damage of any mistake.
+These habits limit the damage of any mistake.
 
 - **Work on copies.** Never point a new tool at the only copy of anything.
 - **Commit before risky steps.** A saved state makes a bad change easy to undo.
@@ -90,6 +88,7 @@ Some cautious defaults hold nearly everywhere.
 
 - **Build and test with made-up data.** Ask the assistant to generate realistic fake records. Keep real customer data out of chats and out of folders an agent can read.
 - **Know where your words go.** What you send to an AI tool is processed on the provider's servers. Read the provider's settings and terms for how long it is kept and whether it is used to improve their systems. Business plans and personal plans often differ.
+- **Say what you do with it.** A line beside a form that says what the details are used for and who receives them is a sensible minimum, and some laws require more.
 - **Collect the minimum.** If the contact form needs a name, an email and a message, do not ask for a phone number or date of birth.
 - **Limit who can see it, and delete what you no longer need.** Put real data behind a login and keep the files out of git.
 
@@ -134,15 +133,12 @@ Code written by an assistant raises two further questions. It can occasionally r
 If you are building something for work, on work time or with work data, your employer's rules apply before any advice in this guide. Breaking them can be a disciplinary matter even when nothing leaks. Find out, preferably in writing:
 
 - [ ] Is there a policy on AI tools? Which tools are approved, and on which kind of account?
-- [ ] What may be put into them? Many organisations forbid customer data, source code, financial figures or confidential documents.
+- [ ] What may be put into them? Many organisations forbid customer data, source code (the code itself), financial figures or confidential documents.
 - [ ] Am I allowed to install software or run my own scripts on a work computer?
 - [ ] May I connect a tool to company systems, such as a shared drive, a database or the email system?
 - [ ] Who owns what I build?
+- [ ] Who in IT or security should know about a tool that colleagues will rely on?
 
-Until you have a clear yes, do not paste company code, customer records, credentials or internal documents into any AI tool, and do not use a personal account for company material. If a tool is not on the approved list, assume the answer is no.
+Until you have a clear yes, do not paste company code, customer records, credentials (passwords and keys) or internal documents into any AI tool, and do not use a personal account for company material. If a tool is not on the approved list, assume the answer is no.
 
 Employment contracts commonly give the employer rights over work made in the course of your job, and sometimes over work made with their equipment or information. If you hope to keep or sell what you build, read your contract and take advice before you start.
-
-Tell your IT or security team early about any tool colleagues will rely on. A tool nobody knows about becomes a problem on the day it breaks or its builder leaves.
-
-The guide's templates include a pre-launch checklist to work through before anyone else uses what you have built.

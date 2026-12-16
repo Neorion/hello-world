@@ -11,12 +11,13 @@ Chapter 4 of the guide explains each part and shows a finished example.
 (Who will use it, how many people, how often, and on what kind of device?)
 
 ## Inputs
-(What goes in? Files, forms, typed text. Say the format, where it comes
-from, and give a small real example if you can.)
+(What goes in? Files, forms, typed text. Say the format and where it comes
+from, and give a few sample lines with anything private replaced by made-up
+values.)
 
 ## Outputs
-(What comes out? A file, a page, an email. Describe exactly what it should
-contain and what it should look like.)
+(What comes out? A file, a page, an email. Give its name and where it is
+saved, and describe exactly what it should contain.)
 
 ## Rules
 (The things it must always or never do. How to treat blanks, duplicates,

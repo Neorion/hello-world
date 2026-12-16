@@ -40,7 +40,7 @@ An app builder runs entirely in your browser. You describe an app, it builds one
 
 It fits web pages and simple web apps when you want something visible quickly with nothing installed.
 
-Check three things before you commit to one:
+Before you commit to one, check:
 
 - **Can you take the code with you?** If the builder lets you export the code, you can move elsewhere later. If it does not, your project lives and dies with that service.
 - **What do you pay while it is running?** Hosting charges usually continue for as long as the app is online.
@@ -54,7 +54,7 @@ Check three things before you commit to one:
 | One-page website | App builder, or a coding agent | A builder gets it online fastest; an agent gives you more control |
 | Equipment loan tracker | Coding agent | Several files, a database and a login need a tool that sees the whole project |
 
-If you cannot decide, start with a chat assistant for planning and questions, and add a coding agent when you begin building. The method in the rest of the guide applies to all four kinds. With a chat assistant you carry out by hand some steps that a coding agent does itself, such as saving files and running commands.
+If you cannot decide, start with a chat assistant for planning and questions, and add a coding agent when you begin building. The method in the rest of the guide applies to all four kinds. With a chat assistant you carry out by hand the steps that a coding agent does itself, and the walkthrough at the end of this chapter shows what that means.
 
 ## What to install
 
@@ -121,23 +121,76 @@ Prices and plan names change too often to print. The two models underneath them 
 
 **Pay per use.** You are charged for the amount of text the assistant reads and writes. The unit is the token, a piece of text about the size of a short word. Costs follow usage, so a heavy month costs more.
 
-Four things are worth knowing whichever you choose:
+Whichever you choose:
 
 - **Agents use more than chat.** A coding agent reads many files and takes many steps for one request, and all of it counts. Long sessions cost more than short ones.
 - **Free tiers exist.** They usually have tighter limits and may give you a less capable assistant. They are enough to try the idea.
 - **App builders often charge in credits.** A credit buys a message or a unit of building work, and hosting may be charged on top.
 - **Set a spending limit if one is offered.** With pay per use, a cap or a low prepaid balance protects you from a surprise. Chapter 9, Secrets, safety and money, goes further.
 
-## Setup checklist
+## Your first hour
 
-- [ ] I have chosen one kind of tool for my first project.
-- [ ] I have checked my employer's rules if the project touches my work.
-- [ ] I have an account with two-step sign-in turned on.
-- [ ] I have read the tool's privacy settings.
-- [ ] A code editor is installed and I can open a folder in it.
-- [ ] `git --version` shows a version number.
-- [ ] Git knows my name and email address.
-- [ ] I have a `projects` folder outside any cloud-synced location.
-- [ ] I have set a spending limit, or confirmed that none is available.
+This walkthrough takes you from an empty folder to a first save point, using a throwaway project. Have git installed and your tool's account ready.
 
-The next chapter, Chapter 3, The words you need, explains the terms your assistant will start using as soon as you begin.
+### 1. Open a terminal in a new project folder
+
+Create a folder called `first-hour` inside your `projects` folder. The way to get a terminal there that is the same on every system is to open that folder in your code editor and then open the editor's built-in terminal, which starts in the folder you opened.
+
+If you prefer a separate terminal window:
+
+- **Windows 11.** In File Explorer, right-click an empty part of the folder and choose Open in Terminal.
+- **macOS.** Open the Terminal app, type `cd` and a space, drag the folder from Finder onto the window, and press Return.
+- **Linux.** Most file managers offer Open in Terminal when you right-click inside the folder.
+
+Then check where you are:
+
+```bash
+pwd
+```
+
+The answer should end in `first-hour`. `pwd` works on macOS, on Linux and in Windows PowerShell. In the older Windows Command Prompt, type `cd` on its own.
+
+### 2. Start git
+
+```bash
+git init
+git status
+```
+
+`git status` should report that there are no commits yet and nothing to commit.
+
+### 3. Start the tool
+
+- **Coding agent.** Follow the tool's own setup steps to start it, whether from this terminal, an editor panel or a desktop app, and confirm that it is working in `first-hour` and nowhere wider. Leave it on the setting where it asks before each change and each command.
+- **Editor assistant.** Open its panel in the editor, with the folder open.
+- **Chat assistant.** Open the chat in your browser. It cannot see the folder, so you do the legwork. When it gives you code, create the file in your editor, paste the code in and save it under the name it gives. When it gives you a command, type it in the terminal and paste back the full output or error. When a change is needed, ask for the complete new file and replace the old one whole.
+
+### 4. Send the first message
+
+!!! say "A first message"
+    "I am not a developer and I am on [Windows, macOS or Linux]. This is a practice project in an empty folder that git is already tracking. Create a script called hello.py that prints today's date and the number of days left in this year. Use Python with no extra libraries. Create no other files and run no git commands. Then tell me the exact command to run it on my system and what I should see."
+
+If the assistant says Python is missing, this is the moment to install it, following its steps one at a time.
+
+### 5. Check it yourself
+
+Run the command it gives you, which will be close to this:
+
+```bash
+python hello.py
+```
+
+Count the days left on a calendar and compare. If the script is one day out, you have met your first unstated rule: does today count? Decide, tell the assistant, and run it again.
+
+### 6. Make the first commit
+
+```bash
+git status
+git add .
+git commit -m "Add hello script that prints days left in year"
+git log --oneline
+```
+
+`git status` should list `hello.py` as untracked and nothing else. If anything else is listed, ask what it is before you add it. If git says it does not know who you are, run the two `git config` commands from earlier in this chapter and commit again. `git log --oneline` should then show one line.
+
+That was one turn of build, check and save, the steps you will repeat in every project.
