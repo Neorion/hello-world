@@ -118,7 +118,7 @@ class Sheet:
 
 def percent_rule(sheet, ref):
     sheet.validate("decimal", ref, operator="between", formula1="0", formula2="0.95",
-                   errorTitle="Percentage", error="Enter a percentage from 0% to 95%.")
+                   errorTitle="Percentage", error="Enter a percentage from 0% to 95%, with the % sign. For example 20%.")
 
 
 # ---------------------------------------------------------------- Job price
@@ -186,7 +186,7 @@ def build_job_sheet(ws, data=None):
     percent_rule(sheet, f"D{markup}")
     sheet.result(f"E{markup}", f"=ROUND(E{total}*D{markup},2)")
     sheet.hint(markup, "A percentage added to the cost. It pays for pick-up, handling, waste and "
-                       "warranty. Type 20 for 20%.", 28)
+                       "warranty. Type it with the % sign, for example 20%.", 28)
     sheet.label(charged, "Materials charged to the customer", bold=True)
     sheet.result(f"E{charged}", f"=E{total}+E{markup}", bold=True)
 
@@ -226,7 +226,7 @@ def build_job_sheet(ws, data=None):
     sheet.entry(f"D{margin}", data.get("margin"), PERCENT)
     percent_rule(sheet, f"D{margin}")
     sheet.hint(margin, "Margin is profit as a share of the price. Materials earn their markup instead. "
-                       "Type 15 for 15%.", 28)
+                       "Type it with the % sign, for example 15%.", 28)
     sheet.label(suggested, "Suggested price before GST")
     sheet.result(f"E{suggested}",
                  f"=IF(D{margin}>=1,0,ROUND((E{J['labour_total']}+E{J['other_total']}+E{J['overhead']})"
@@ -234,8 +234,9 @@ def build_job_sheet(ws, data=None):
     sheet.label(yours, "Your price before GST, if you want to change it")
     sheet.entry(f"E{yours}", data.get("yours"), MONEY)
     sheet.hint(yours, "Leave blank to use the suggested price. Fill in to round it or to match the market.")
+    # A zero here means "not filled in", not a price of nothing
     sheet.label(price, "Price before GST", bold=True)
-    sheet.result(f"E{price}", f'=IF(E{yours}="",E{suggested},E{yours})', bold=True)
+    sheet.result(f"E{price}", f'=IF(OR(E{yours}="",E{yours}=0),E{suggested},E{yours})', bold=True)
     sheet.label(gst_amount, "GST (10%)")
     sheet.result(f"E{gst_amount}", f'=IF(C{J["gst"]}="No",0,ROUND(E{price}*0.1,2))')
     sheet.hint(gst_amount, "Shows $0.00 when Registered for GST is set to No.")
@@ -254,7 +255,8 @@ def build_job_sheet(ws, data=None):
     sheet.label(on_cost, "The same profit as a markup on cost (profit divided by cost)")
     sheet.result(f"E{on_cost}", f'=IF(E{cost}=0,"",E{profit}/E{cost})', PERCENT)
     sheet.hint(on_cost, "Markup is always the bigger number. See the How to use sheet.")
-    ws[f"B{warning}"] = f'=IF(E{profit}<0,"Warning: this price is below your costs.","")'
+    ws[f"B{warning}"] = (f'=IF(D{margin}>=1,"The target margin must be less than 100%.",'
+                         f'IF(E{profit}<0,"Warning: this price is below your costs.",""))')
     ws[f"B{warning}"].font = Font(name="Arial", size=10, bold=True, color="B00020")
     ws.freeze_panes = "A5"
 
@@ -352,7 +354,7 @@ def build_rate_sheet(ws, data=None):
     sheet.label(week_hours, "Billable hours in a working week")
     sheet.entry(f"E{week_hours}", data.get("week_hours"), HOURS)
     sheet.hint(week_hours, "Hours you can charge to a job. Leave out quoting, travel between jobs, "
-                           "pick-ups, paperwork and call-backs. Be realistic.", 28)
+                           "paperwork, call-backs and pick-ups you do not charge for. Be realistic.", 28)
     sheet.label(own, "Your billable hours in a year", bold=True)
     sheet.result(f"E{own}", f"=E{working}*E{week_hours}", HOURS, bold=True)
     sheet.label(crew, "Billable hours worked by your crew in a year, if any")
@@ -377,7 +379,8 @@ def build_rate_sheet(ws, data=None):
     sheet.label(margin, "Target profit margin")
     sheet.entry(f"D{margin}", data.get("margin"), PERCENT)
     percent_rule(sheet, f"D{margin}")
-    sheet.hint(margin, "Profit as a share of the rate. It pays for growth, bad debts and slow months.")
+    sheet.hint(margin, "Profit as a share of the rate. It pays for growth, bad debts and slow months. "
+                       "Type it with the % sign, for example 15%.", 28)
     sheet.label(rate, "Charge-out rate before GST", bold=True)
     sheet.result(f"E{rate}", f'=IF(OR(E{own}<=0,D{margin}>=1),"",E{even}/(1-D{margin}))', bold=True)
     sheet.label(gst_amount, "GST (10%)")
@@ -411,6 +414,7 @@ MARKUPS = [0.10, 0.15, 0.20, 0.25, 0.30, 0.40, 0.50, 1.00]
 HOW_TO = [
     ("Job pricing calculator: how to use it", "title"),
     ("Yellow cells are for you to fill in. Green cells are calculated: do not type over them. "
+     "Type percentages with the % sign, for example 20%. "
      "The two example sheets show a finished calculation and can be deleted.", ""),
     ("", ""),
     ("Step 1. Work out your hourly figures once (Hourly rate sheet)", "head"),

@@ -7,7 +7,7 @@ Good records make tax time quicker and settle arguments. The rule of thumb is to
 
 The ATO says you must generally keep business records for at least five years. The five years run from when you prepared or got the record, or from when the transaction was completed, whichever is later. Records can be on paper or electronic, and must be in English or easy to convert to English.
 
-Some records need to be kept longer. Building laws in your state may set their own periods, and the time a customer has to raise a defect in building work can run for more than five years in some states. Many tradies keep job files for longer for that reason. Check with your accountant and your state regulator.
+Some records need to be kept longer. A company must keep its financial records for seven years under company law. Building laws in your state may set their own periods, and the time a customer has to raise a defect in building work can run for more than five years in some states. Many tradies keep job files for longer for that reason. Check with your accountant and your state regulator.
 
 ## What to keep for tax
 

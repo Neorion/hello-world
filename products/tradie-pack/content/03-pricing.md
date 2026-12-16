@@ -7,7 +7,7 @@ The calculator builds a price from your real costs, adds the profit you choose, 
 
 Open the **Hourly rate** sheet. It answers one question: what does an hour of your time have to bring in?
 
-You cannot charge for every hour you work. Quoting, travel, pick-ups, paperwork, call-backs, holidays, sick days and wet days are all unpaid. The sheet asks for the hours you can really charge to a job.
+You cannot charge for every hour you work. Quoting, travel between jobs, paperwork, call-backs, holidays, sick days and wet days are all unpaid. The sheet asks for the hours you can really charge to a job.
 
 The example uses these figures. They are an illustration only. Yours will be different.
 
@@ -28,7 +28,7 @@ The example uses these figures. They are an illustration only. Yours will be dif
 | Charge-out rate at a 15% margin | $93.03 ÷ 0.85 | $109.45 |
 | Charge-out rate including GST | $109.45 × 1.1 | $120.39 |
 
-A sole trader does not have to pay super for themselves. It is your choice, and the sheet lets you set the rate. Employers must pay super for their employees: the super guarantee rate has been 12% since 1 July 2025.
+A sole trader does not have to pay super for themselves. It is your choice, and the sheet lets you set the rate. Employers must pay super for their employees: the super guarantee rate has been 12% since 1 July 2025. Some contractors who are paid mainly for their labour count as employees for super, so check with the ATO before you take anyone on.
 
 ## Then, price the job
 

@@ -58,8 +58,10 @@ START HERE
        04-Variation-Form.docx
        05-Job-Pricing-Calculator.xlsx
        06-Customer-Message-Scripts.docx and .txt
-     The Word files open in Microsoft Word, Google Docs, LibreOffice and Apple Pages.
-     The calculator opens in Excel, Google Sheets and LibreOffice.
+     They are standard .docx and .xlsx files, the formats used by Microsoft Word
+     and Excel, Google Docs and Sheets, LibreOffice and Apple Pages. They were
+     built and checked in LibreOffice. Look over each file the first time you
+     open it in another program.
   3. The "examples" folder shows each Word template filled in. The business and
      customer in the examples are made up.
 

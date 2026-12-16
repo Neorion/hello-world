@@ -47,7 +47,7 @@ GROUPS = [
          "[date]. If you would like to go ahead, let me know and I will book you in. If it is not right "
          "for you at the moment, no problem at all. [Your name]"),
         ("Quote accepted: deposit and booking",
-         "When the customer says yes.",
+         "When the customer says yes. Check your state's deposit limit before you set the amount.",
          "Thanks [name], glad to be doing the job. To book it in, please sign and return the quote. "
          "I will send an invoice for the deposit of $[amount]. Once that is paid I will confirm your "
          "start date, which looks like [date]. [Your name]"),
@@ -122,8 +122,8 @@ GROUPS = [
          "Two weeks or more overdue, after a phone call has not worked.",
          "Hi [name], invoice [number] for $[amount] was due on [date] and is still unpaid. I have tried "
          "to reach you on [dates]. Please pay the amount, or call me to agree on a plan, by [date]. "
-         "I would much rather sort this out between us. If I have not heard from you by then, I will need "
-         "to look at other ways to recover the amount. [Your name], [phone]"),
+         "I would much rather sort this out between us. If I have not heard from you by then, I will get "
+         "advice on what to do next. [Your name], [phone]"),
     ]),
     ("After the job", [
         ("Asking for a review",

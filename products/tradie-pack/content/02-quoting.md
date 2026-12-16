@@ -44,7 +44,7 @@ The template has five short terms. Change the wording to suit your business.
 - **Hidden problems.** Tells the customer in advance that you will stop and talk if you find one.
 
 !!! warn "Larger jobs need more than a quote"
-    For home building work above a set value, each state and territory requires a written contract with particular contents, and may limit the deposit. The value and the rules differ from state to state. This quote template is not that contract. Check with your state or territory building regulator before you quote larger jobs.
+    For home building work above a set value, state and territory laws generally require a written contract with particular contents, and may limit the deposit. The value and the rules differ from state to state. This quote template is not that contract. Check with your state or territory building regulator before you quote larger jobs.
 
 ## Before you send it
 

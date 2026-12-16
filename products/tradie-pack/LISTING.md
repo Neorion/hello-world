@@ -42,7 +42,7 @@ Quote, tax invoice, invoice, variation form, job pricing calculator and 22 custo
 > - It is general information. It is not legal, tax or financial advice. Rules differ by state and territory and by trade.
 > - Not included: contracts, completion or compliance certificates, and safety documents such as a SWMS. Licensing rules and the rules for home building contracts on larger jobs are set by each state and territory and are not covered. The quote is not a building contract.
 > - The Word templates do not add up for you. You type the amounts in. The calculator does the sums for a job price.
-> - The Word files open in Microsoft Word, Google Docs, LibreOffice and Apple Pages. The calculator opens in Excel, Google Sheets and LibreOffice.
+> - The templates are standard .docx and .xlsx files, the formats used by Microsoft Word and Excel, Google Docs and Sheets, LibreOffice and Apple Pages. They were built and checked in LibreOffice. If a file does not display properly in your program, the refund below applies.
 > - Licence for one business. 14-day refund: reply to your receipt.
 
 **Tags:** tradie, australia, quote template, tax invoice template, variation form, job pricing calculator, sole trader, small business
@@ -53,11 +53,11 @@ Quote, tax invoice, invoice, variation form, job pricing calculator and 22 custo
 
 ## Decisions that are yours
 
-- **Price.** US$19 is on the listing and the sales page. It has not been tested with buyers. Gumroad charges in US dollars, so the sales page says so. Australian buyers may expect Australian dollars: decide whether to say more about that.
+- **Price.** US$19 is on the listing and the sales page (the buttons read US$19). It has not been tested with buyers. Gumroad charges in US dollars, so the sales page says so. Australian buyers may expect Australian dollars: decide whether to say more about that.
 - **Refund promise.** The listing and the sales page promise 14 days. Change both if you want different terms.
 - **Seller name and contact.** The pack carries no brand, author name, web address or email address. Buyers can reach you only by replying to the Gumroad receipt. Decide whether that is enough.
 - **Accuracy review.** The tax figures were checked against published ATO information in December 2026 using web search results, not by a tax professional. Consider paying an accountant or bookkeeper to read the guide (19 pages) before launch, and recheck the figures listed in its appendix each July.
-- **Software claims.** The files were built and checked in LibreOffice. The listing also names Microsoft Word, Excel, Google Docs, Google Sheets and Apple Pages. Open each file in those once before launch, or remove the names you have not tried.
+- **Software claims.** The files were built and checked in LibreOffice only. The listing, the sales page, the guide and READ-ME-FIRST.txt name Microsoft Word, Excel, Google Docs, Google Sheets and Apple Pages as programs that use the .docx and .xlsx formats, and say plainly that the files were checked in LibreOffice. They do not say the files were tested in those programs. Open each file in Word, Excel, Google Docs and Google Sheets once before launch all the same: most buyers will use one of them.
 - **Example business.** The filled-in examples use "Example Carpentry (sample only)" with an ABN of all zeros and phone numbers from the range set aside for fiction.
 - **Sales page fonts.** The page loads its font from Google Fonts, the same as the other sales pages in this repository.
 

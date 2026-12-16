@@ -39,6 +39,6 @@ The templates and scripts in this pack do not charge late fees or interest. If y
 
 ## If it is still not paid
 
-Your options depend on your state and on whether the customer is a home owner or a business. They include a formal letter of demand, your state or territory's small business commissioner or fair trading office, a civil tribunal or small claims court, and, for construction work, your state's security of payment laws. Those laws mainly cover payment claims between businesses, and may not apply when the customer is a home owner.
+Your options depend on your state and on whether the customer is a home owner or a business. They include a formal letter of demand, your state or territory's small business commissioner or fair trading office, a civil tribunal or small claims court, and, for construction work, your state's security of payment laws. Those laws mainly cover payment claims between businesses. Whether they apply when the customer is a home owner differs from state to state.
 
 Before you take any of those steps, get advice from your trade association, a community legal centre or a solicitor. Weigh the amount against your time. A signed quote, signed variations, dated photos and a record of your reminders are what any of those routes will ask you for.

@@ -13,14 +13,14 @@ Set each template up once with your business details, save it as your master cop
 
 Words in [square brackets] are placeholders. Replace every one, or delete it, before you send the document. Search the file for `[` as a last check.
 
-The files open in Microsoft Word, Google Docs, LibreOffice and Apple Pages. To send a quote or invoice, save it as a PDF first (File, then Save As or Export) so the customer cannot change it by accident and it looks the same on every phone.
+The templates are standard .docx files, the format used by Microsoft Word, Google Docs, LibreOffice and Apple Pages. They were built and checked in LibreOffice. Layout can shift a little from one program to another, so look over each file the first time you open it. To send a quote or invoice, save it as a PDF first (File, then Save As or Export) so the customer cannot change it by accident and it looks the same on every phone.
 
 ## 01 Quote
 
 Fill in the customer, the site, the scope of work, the line items and what is not included. Chapter 2, Quoting well, covers what to write.
 
 - **If you are registered for GST**, show the subtotal, the GST and the total, as the template does.
-- **If you are not registered**, delete the Subtotal and GST rows, rename the last row to Total, and add the line "No GST has been charged" under it.
+- **If you are not registered**, follow the note in square brackets under the totals: delete the Subtotal and GST rows, rename the last row to Total, and type "No GST has been charged" in place of the note. A quote from a business that is not registered must not show GST.
 
 The table has eight item rows. To add one, click in the last row and choose Insert row below. Delete rows you do not need.
 
@@ -36,7 +36,7 @@ Use it whenever the job changes after the quote is accepted: extra work, less wo
 
 ## 05 Job pricing calculator
 
-The workbook opens in Excel, Google Sheets and LibreOffice. It has five sheets. Start with How to use. Chapter 3, Pricing a job, walks through the worked example.
+The workbook is a standard .xlsx file, the format used by Excel, Google Sheets and LibreOffice. It has five sheets. Start with How to use. Type percentages with the % sign, for example 20%. Chapter 3, Pricing a job, walks through the worked example.
 
 ## 06 Customer message scripts
 

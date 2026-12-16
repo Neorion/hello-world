@@ -312,7 +312,7 @@ def build_quote(path, example=False):
         items = []
         total_rows = [("Subtotal (ex GST)", ""), ("GST (10%)", ""), ("Total (inc GST)", "")]
         excluded = ["[List what this quote does not cover.]"]
-        fill = {"valid": "[30]", "deposit": "[amount]", "balance": "[on completion / within 7 days of the invoice date]"}
+        fill = {"valid": "[30]", "deposit": "[amount: check your state's deposit limit]", "balance": "[on completion / within 7 days of the invoice date]"}
         signer = [("Customer", "", "")]
 
     header_block(doc, "QUOTE", business, meta)
@@ -320,6 +320,11 @@ def build_quote(path, example=False):
     box(doc, "SCOPE OF WORK", scope, 1.9)
     items_table(doc, ["Description", "Qty", "Unit price", "Amount"], [10.4, 1.4, 2.4, 2.8], items)
     totals(doc, total_rows)
+    if not example:
+        # On the page itself, so a business that is not registered cannot miss it
+        note(doc, "[Not registered for GST? Delete the Subtotal and GST rows above, change the last "
+                  "label to Total, and type No GST has been charged in place of this note. "
+                  "Registered for GST? Delete this note.]", after=6)
     box(doc, "NOT INCLUDED", excluded, 1.2)
     heading(doc, "TERMS")
     for line in QUOTE_TERMS:

@@ -39,7 +39,7 @@ Hi [name], I am planning my work for the next few weeks. The quote for [job] is 
 
 
 6. Quote accepted: deposit and booking
-When: When the customer says yes.
+When: When the customer says yes. Check your state's deposit limit before you set the amount.
 
 Thanks [name], glad to be doing the job. To book it in, please sign and return the quote. I will send an invoice for the deposit of $[amount]. Once that is paid I will confirm your start date, which looks like [date]. [Your name]
 
@@ -133,7 +133,7 @@ Hi [name], thanks for letting me know. I can split invoice [number] into [number
 20. Final reminder
 When: Two weeks or more overdue, after a phone call has not worked.
 
-Hi [name], invoice [number] for $[amount] was due on [date] and is still unpaid. I have tried to reach you on [dates]. Please pay the amount, or call me to agree on a plan, by [date]. I would much rather sort this out between us. If I have not heard from you by then, I will need to look at other ways to recover the amount. [Your name], [phone]
+Hi [name], invoice [number] for $[amount] was due on [date] and is still unpaid. I have tried to reach you on [dates]. Please pay the amount, or call me to agree on a plan, by [date]. I would much rather sort this out between us. If I have not heard from you by then, I will get advice on what to do next. [Your name], [phone]
 
 
 ============================================================

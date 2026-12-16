@@ -33,23 +33,23 @@ Add 10% GST to your taxable sales and use the **02 Tax invoice** template. The A
 
 Do not remove the heading, your ABN, the date or the GST figures from the template. Without them the document may not be a valid tax invoice.
 
-!!! tip "GST on each line and as a total"
-    The template shows GST on each line and again as a total. Filling in both is the clearest way to show which items include GST. If you ever sell something GST-free on the same invoice, put $0.00 in its GST column.
+!!! tip "GST on each line, or as a total"
+    The template shows GST on each line and again as a total, the clearest way to show which items include GST. If everything on the invoice is taxable, you can show GST as a total only: delete the GST column and rename the last column Amount (ex GST). For a GST-free item, keep the column and enter $0.00.
 
 ## If you are not registered: the plain invoice
 
 Use the **03 Invoice** template.
 
-- Do not call it a tax invoice. The ATO says an invoice from a business that is not registered for GST should not include those words.
+- Do not call it a tax invoice. The ATO says an invoice from an unregistered business should not include those words.
 - Do not add GST to your price or show a GST amount.
-- Keep your ABN on it. If you do not quote an ABN, a business customer may have to withhold tax from the payment.
+- Keep your ABN on it. If you do not quote an ABN, a business customer generally has to withhold tax from the payment at the top tax rate.
 - Keep the line that says no GST has been charged. It tells a business customer that there is no GST to claim.
 
 If you register later, switch to the tax invoice from the date your registration starts.
 
 ## Deposits and part payments
 
-When a customer pays a deposit, give them a receipt or an invoice for it, and show it on the final invoice in the Less deposit paid row. If you are registered for GST, ask your accountant how to report GST on deposits and progress payments, because the timing depends on how you account for GST.
+When a customer pays a deposit, give them a receipt or an invoice for it, and show it on the final invoice in the Less deposit paid row. If you are registered, ask your accountant when to report GST on deposits and progress payments. The timing depends on how you account for GST.
 
 ## Checking the sums
 
@@ -58,4 +58,4 @@ The Word invoice does not calculate. For a GST-registered business:
 - Amount including GST = price excluding GST × 1.1
 - GST in a GST-inclusive amount = amount ÷ 11
 
-Check that the lines add up to the subtotal, that GST is 10% of the subtotal, and that the amount due is the total less anything already paid.
+Check that the lines add up to the subtotal, that GST is 10% of it, and that the amount due is the total less anything paid.
