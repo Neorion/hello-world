@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Solution Architect Interview Kit</title>
+<meta name="description" content="A working method for the solution architect design round, with three worked scenarios, a 64-question bank, a 30-day plan and five editable templates.">
+<meta property="og:title" content="The Solution Architect Interview Kit">
+<meta property="og:description" content="A working method for the design round, the project deep dive and the stakeholder questions. Guide plus five editable templates.">
+<meta property="og:image" content="img/cover.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#14213d; --accent:#1f5fd1; --muted:#5b6676; --rule:#d9dee6; --tint:#f3f6fb; --bg:#ffffff; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Inter, system-ui, -apple-system, "Segoe UI", Arial, sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; font-size:17px; }
+  img { max-width:100%; display:block; }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
+  .kicker { font-size:13px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); margin:0 0 10px; }
+  h1 { font-size:clamp(34px,6vw,56px); line-height:1.05; letter-spacing:-.025em; margin:0 0 18px; font-weight:800; }
+  h2 { font-size:clamp(26px,4vw,34px); line-height:1.15; letter-spacing:-.015em; margin:0 0 14px; font-weight:750; }
+  h3 { font-size:18px; margin:0 0 6px; }
+  p { margin:0 0 14px; }
+  section { padding:64px 0; }
+  section.alt { background:var(--tint); }
+
+  .hero { background:var(--ink); color:#fff; padding:56px 0 64px; }
+  .hero .kicker { color:#9fb4d6; }
+  .hero .grid { display:grid; grid-template-columns:1.15fr .85fr; gap:48px; align-items:center; }
+  .hero p.sub { font-size:20px; color:#c9d5e8; max-width:34em; }
+  .hero img { border-radius:6px; box-shadow:0 24px 60px rgba(0,0,0,.45); max-width:340px; margin:0 auto; }
+  .btn { display:inline-block; background:var(--accent); color:#fff; font-weight:700; font-size:18px; padding:15px 28px; border-radius:8px; text-decoration:none; }
+  .btn:hover, .btn:focus { background:#1a52b8; }
+  .btn-note { font-size:14px; color:#9fb4d6; margin-top:12px; }
+  section .btn-note { color:var(--muted); }
+
+  .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:26px; }
+  .card { background:#fff; border:1px solid var(--rule); border-radius:10px; padding:20px; }
+  .card p { font-size:15.5px; color:#2c3848; margin:0; }
+  .card .tag { font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); margin-bottom:6px; }
+
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:40px; }
+  ol.chapters { margin:18px 0 0; padding:0; list-style:none; counter-reset:c; columns:2; column-gap:40px; }
+  ol.chapters li { counter-increment:c; padding:10px 0 10px 40px; border-bottom:1px solid var(--rule); position:relative; break-inside:avoid; font-weight:550; }
+  ol.chapters li::before { content:counter(c); position:absolute; left:0; color:var(--accent); font-weight:700; }
+  ol.chapters li span { display:block; font-weight:400; font-size:15px; color:var(--muted); }
+
+  .samples { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:26px; }
+  .samples img { border:1px solid var(--rule); border-radius:6px; box-shadow:0 8px 24px rgba(20,33,61,.10); }
+
+  ul.plain { padding-left:1.2em; margin:10px 0 0; }
+  ul.plain li { margin-bottom:8px; }
+  ul.plain li::marker { color:var(--accent); }
+
+  details { border-bottom:1px solid var(--rule); padding:16px 0; }
+  summary { font-weight:650; cursor:pointer; font-size:18px; }
+  details p { margin:10px 0 0; color:#2c3848; }
+
+  .cta { text-align:center; }
+  footer { padding:30px 0 50px; font-size:14px; color:var(--muted); border-top:1px solid var(--rule); }
+
+  @media (max-width:820px) {
+    .hero .grid, .two { grid-template-columns:1fr; gap:32px; }
+    .cards, .samples { grid-template-columns:1fr; }
+    ol.chapters { columns:1; }
+    section { padding:48px 0; }
+    .wrap { padding:0 16px; }
+  }
+</style>
+</head>
+<body>
+
+<!--
+  TO GO LIVE: change the two values below.
+  CHECKOUT_URL is the link to your Gumroad product page. PRICE is what is shown on the buttons.
+-->
+<script>
+  const CHECKOUT_URL = "#set-your-gumroad-link";
+  const PRICE = "$49";
+</script>
+
+<header class="hero">
+  <div class="wrap grid">
+    <div>
+      <p class="kicker">For solution architect interviews</p>
+      <h1>Walk into the design round with a method, not a memory test.</h1>
+      <p class="sub">A 63-page guide and five editable templates that show you how to take a vague problem, find its real constraints, choose between options and explain the trade-off. That is what the interview is scoring.</p>
+      <a class="btn buy" href="#">Get the kit</a>
+      <p class="btn-note">Instant download. PDF guide, four Word templates and one spreadsheet.</p>
+    </div>
+    <img src="img/cover.png" alt="Cover of The Solution Architect Interview Kit" width="340" height="481">
+  </div>
+</header>
+
+<section>
+  <div class="wrap two">
+    <div>
+      <p class="kicker">The idea</p>
+      <h2>Most candidates show what they know. Interviewers are watching how you decide.</h2>
+    </div>
+    <div>
+      <p>A solution architect interview hands you a problem with half the information missing, on purpose. The people across the table are noting whether you ask before you draw, whether you can name the alternatives, and whether you can say what your choice costs.</p>
+      <p>This kit gives you a seven-step method with a time budget for each step, then material to practise it on: three scenarios worked from first question to final summary, ten trade-offs argued both ways, and a 30-day plan.</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <p class="kicker">What you get</p>
+    <h2>One guide, five working documents</h2>
+    <div class="cards">
+      <div class="card"><div class="tag">PDF, 63 pages</div><h3>The guide</h3><p>Twelve chapters and two appendices, with diagrams, example answers and a bookmarked contents list.</p></div>
+      <div class="card"><div class="tag">Word</div><h3>Solution Design Document</h3><p>A complete structure with guidance in every section. Practise with it, then use it on the job.</p></div>
+      <div class="card"><div class="tag">Word</div><h3>Architecture Decision Record</h3><p>One page for one decision, with a fully worked example on the second page.</p></div>
+      <div class="card"><div class="tag">Word</div><h3>Requirements checklist</h3><p>56 questions to ask before you design, grouped by quality attribute, with room for answers.</p></div>
+      <div class="card"><div class="tag">Excel / Google Sheets</div><h3>Options matrix</h3><p>Weighted comparison of up to four options. The arithmetic is done for you, with a worked example.</p></div>
+      <div class="card"><div class="tag">Word</div><h3>Project story worksheet</h3><p>Prepare the three project stories you will be asked about, with the follow-up questions to rehearse.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="kicker">Inside the guide</p>
+    <h2>Twelve chapters</h2>
+    <ol class="chapters">
+      <li>What the interview is really testing<span>The five signals a panel writes down</span></li>
+      <li>The interview loop, stage by stage<span>What each round decides and how to prepare</span></li>
+      <li>A method for the design round<span>Seven steps with a time budget, and how to handle pushback</span></li>
+      <li>Quality attributes and the numbers behind them<span>Availability, recovery, estimation, with the arithmetic</span></li>
+      <li>Ten trade-offs you must be able to argue both ways<span>Build or buy, sync or async, one region or several, and seven more</span></li>
+      <li>Three worked scenarios<span>A cloud migration, a post-acquisition customer view, a telemetry platform</span></li>
+      <li>The project deep dive<span>A six-part structure for telling your own work</span></li>
+      <li>Stakeholder and behavioural questions<span>Twenty questions, what each tests, three answers worked out</span></li>
+      <li>Case studies and presentations<span>An eight-slide structure and how to take questions</span></li>
+      <li>Technical question bank<span>64 questions with what a strong answer covers</span></li>
+      <li>Your questions, warning signs and the offer<span>What to ask them, and what their answers mean</span></li>
+      <li>The 30-day plan<span>About five hours a week, with checklists for the day</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <p class="kicker">Sample pages</p>
+    <h2>See what you are buying</h2>
+    <div class="samples">
+      <img src="img/sample-1.png" alt="Sample page: the seven-step method for the design round" loading="lazy">
+      <img src="img/sample-2.png" alt="Sample page: availability targets and what they mean in downtime" loading="lazy">
+      <img src="img/sample-3.png" alt="Sample page: a worked design scenario with diagram" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap two">
+    <div>
+      <p class="kicker">Good fit</p>
+      <h2>Who it is for</h2>
+      <ul class="plain">
+        <li>Senior engineers and tech leads going for their first architect role.</li>
+        <li>Infrastructure, integration and data specialists moving into solution architecture.</li>
+        <li>Business analysts and consultants moving towards the technical side.</li>
+        <li>Working architects who have not interviewed for a few years.</li>
+      </ul>
+    </div>
+    <div>
+      <p class="kicker">Not a fit</p>
+      <h2>Who it is not for</h2>
+      <ul class="plain">
+        <li>Anyone looking for leaked questions from a named employer. There are none here.</li>
+        <li>Preparation for a cloud provider certification. Use the provider's own material for that.</li>
+        <li>Coding interviews. This covers design, judgement and communication.</li>
+        <li>People with no technical background yet. The guide assumes you have built or run systems.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <p class="kicker">Questions</p>
+    <h2>Before you buy</h2>
+    <details><summary>What format is it in?</summary><p>One PDF guide, four Word documents (.docx) and one spreadsheet (.xlsx), delivered as a single ZIP file. The Word files open in Microsoft Word, Google Docs and LibreOffice. The spreadsheet opens in Excel, Google Sheets and LibreOffice.</p></details>
+    <details><summary>Is it tied to one cloud provider?</summary><p>No. The method, trade-offs and scenarios are written in terms of responsibilities, such as "a managed relational database" or "a durable queue", so they apply whichever platform the employer uses.</p></details>
+    <details><summary>Will it get me the job?</summary><p>No guide can promise that. It will help you present the experience you already have in the order interviewers need to hear it, and it gives you a structured way to practise.</p></details>
+    <details><summary>Which countries is it written for?</summary><p>The interview content applies anywhere. The short section on pay and offers is deliberately general, because that depends on your local market.</p></details>
+    <details><summary>Can I share it with my team?</summary><p>The licence is for one person. You can use the templates in your own work, including commercially. Please do not redistribute the files.</p></details>
+    <details><summary>What if it is not what I expected?</summary><p>Reply to your receipt email within 14 days and you will get a refund.</p></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>A method you can run under pressure</h2>
+    <p>Guide, five templates, instant download.</p>
+    <a class="btn buy" href="#">Get the kit</a>
+    <p class="btn-note">Secure checkout by Gumroad. Tax is calculated at checkout where it applies.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>The Solution Architect Interview Kit is general career guidance. It is not a guarantee of employment and is not legal or financial advice.</p>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll("a.buy").forEach(function (a) {
+    a.href = CHECKOUT_URL;
+    a.textContent = "Get the kit for " + PRICE;
+  });
+</script>
+</body>
+</html>
