@@ -173,10 +173,68 @@ GST registration is only compulsory at A$75,000 turnover, so tax is not the bind
 - Whether Australian state licensing rules restrict advertising trade services (for example, displaying a licence number in ads for plumbing or electrical work) by an unlicensed intermediary was not researched and is a material open question for model 2.
 - Privacy Act and Spam Act obligations for cold outreach and for handling consumer lead data were not researched.
 
+## 6. Added criteria: is each model genuinely passive, ethical, and quality-rewarding?
+
+### Takeaway
+No model studied is passive, ethical and quality-rewarding and also likely to pay a no-audience part-timer meaningful money. The models that pass all three tests (a small paid software tool or marketplace app, and conventional investing) either have a near-zero median outcome or return only a few percent of capital; the model with the best odds of income (productised services) fails the passivity test; and rank-and-rent fails the ethics test in its common form.
+
+### Cited Findings
+
+**Platform rules and consumer law relevant to the ethics test**
+- Google defines scaled content abuse as many pages generated for the primary purpose of manipulating Search rankings and not helping users, whether made by automation, humans or both — [Google Search Central, March 2024](https://developers.google.com/search/blog/2024/03/core-update-spam-policies)
+- Google's doorway abuse policy covers sites or pages built to rank for specific similar queries, including multiple domains or pages aimed at specific regions or cities that funnel users to one destination — [Google spam policies](https://developers.google.com/search/docs/essentials/spam-policies)
+- Lead generation agents or companies are not eligible for a Google Business Profile — [Google Business Profile policies](https://support.google.com/business/answer/13762416)
+- The ACCC treats four review practices as potentially misleading: not clearly disclosing incentivised reviews, creating or allowing fake positive reviews, preventing, editing or removing negative reviews, and misrepresenting ratings or review counts — [ACCC: online reviews](https://www.accc.gov.au/business/advertising-and-promotions/online-reviews-for-product-and-services)
+- An ACCC sweep found 37% of 137 businesses reviewed had engaged in concerning review conduct — [ACCC media release](https://www.accc.gov.au/media-release/scrutiny-of-influencers-and-businesses-for-misleading-advertising-and-online-reviews-continues)
+- Older ACCC best-practice guidance, as summarised by a law firm, says incentives should be offered regardless of whether the review is positive or negative — [Clifford Chance briefing](https://cliffordchance.com/content/dam/cliffordchance/briefings/2016/10/the-accc-continues-to-focus-on-online-customer-reviews.pdf)
+
+**Wider options: marketplace apps, extensions, plugins**
+- Shopify lets developers keep 100% of their first US$1M in lifetime gross app revenue (counted from 1 January 2025) and 85% above that — [Shopify revenue share](https://shopify.dev/docs/apps/launch/distribution/revenue-share)
+- Shopify reported more than US$1 billion paid to developers in the prior year (April 2026 post), with no distribution published — [Shopify news](https://www.shopify.com/news/billion-dollar-ecosystem)
+- A third-party estimate puts median Shopify app monthly revenue at about $191 for the youngest apps, rising with app age to about $19,098; the article calls its figures rough estimates — [Barn2](https://barn2.com/blog/shopify-app-store-saturation/)
+- A 2021 analysis put median Shopify app revenue at $725/month with the mean far higher (dated; method unverified) — [Spur-i-t](https://spur-i-t.com/blog/shopify-app-store-analysis-2021/)
+- A July 2026 article describes Shopify app income as a power law: most developers earn very little, a middle tier earns $2,000 to $20,000 MRR, a small top tier far more (no percentages given) — [AdsX](https://adsx.com/blog/how-much-shopify-app-developers-make)
+- 4.7% of Chrome extensions support some form of payment, mostly one-off purchase — [DebugBear](https://www.debugbear.com/blog/counting-chrome-extensions)
+- A developer account puts realistic free-to-paid conversion for extensions at 0.5 to 2% (anecdote) — [DEV Community](https://dev.to/ktg0215/real-numbers-freemium-chrome-extension-monetization-after-6-months-5hga)
+- Starter Story's "average successful Chrome extension makes $72.8K per month" covers only its own selected case studies and is a textbook survivorship-bias figure — [Starter Story](https://www.starterstory.com/ideas/chrome-extension/how-much-do-they-make)
+- Freemius (a vendor) states there is no reliable average WordPress plugin developer income; its cited examples (WP Fusion about $776,000 net revenue in 2024, Barn2 about $1.7M) are outliers — [Freemius](https://freemius.com/blog/how-wordpress-plugin-developers-make-money/)
+
+**Baseline: what truly passive money returns in Australia**
+- Australian shares returned about 9% a year over the 30 years to 30 June 2026 (All Ordinaries total return, dividends reinvested, before fees and tax) — [Betashares](https://www.betashares.com.au/advisers/insights/power-of-investing/)
+- Vanguard's index chart put Australian shares at 9.2% a year for the 30 years to June 2023 — [Canstar](https://www.canstar.com.au/investor-hub/australian-share-performance-30-years/)
+- The RBA cash rate was 4.85% after a fifth 2026 rise on 3 November 2026 (other, older pages cite 4.6% and 4.35%) — [Finder](https://www.finder.com.au/bank-interest-rates)
+- Top savings rates in December 2026 were about 6.50% p.a., introductory only; many banks offer above 4.5%; headline rates are largely bonus rates lost if monthly conditions are missed — [Money.com.au](https://www.money.com.au/high-interest-savings-accounts); [Finder](https://www.finder.com.au/bank-interest-rates); [Infochoice](https://www.infochoice.com.au/product/savings-account/6078)
+
+### Inferences
+
+No source measured hours per week for any model. The hour ranges below are my estimates from how each model operates and must be presented as estimates.
+
+| Model | Passivity (estimated hours/week after launch; does income stop if work stops?) | Ethics | Quality |
+|---|---|---|---|
+| 1. Niche micro-SaaS for trades | Est. 2 to 6 h/week for support, fixes, billing. Income continues for a while if work stops, then decays through churn and breakage. Semi-passive at best. | Clean by default. Risk only if marketed with fake reviews or spam outreach, or if a review-request feature gates unhappy customers (the ACCC lists suppressing negative reviews as potentially misleading). | Rewards a good product: retention depends on it working. |
+| 2. Rank-and-rent / lead-gen sites | Est. 1 to 3 h/week once ranked and rented, but months of unpaid work first. Income is fragile: a tenant can cancel at will and a spam update can end it. | Fails in its common form. City-by-city template pages match Google's doorway and scaled-content definitions, a lead-gen operator is ineligible for a Business Profile, and a site posing as a local tradesman is plausibly misleading conduct under Australian Consumer Law (my reading). An honest version exists (a clearly labelled directory or referral site) but ranks more slowly. | Rewards ranking skill and volume, not service quality. The consumer gets whichever tradesman pays. |
+| 3. Productised services | Not passive. Est. 5 to 15+ h/week while clients are active. Income stops when delivery stops, apart from small recurring fees. | Clean if delivery is honest. Review automation must invite all customers and disclose incentives; AI receptionist setups should disclose that callers are talking to AI (my view, no source found). | Rewards quality strongly: referrals and retention. |
+| 4. Paid newsletter / course / content site | Newsletter: not passive, a standing weekly obligation. Course: front-loaded, then low. Content site: low upkeep but traffic eroding. | Clean if original. Mass AI content sites fall under scaled content abuse. | Newsletters and courses reward quality; ad-funded content sites reward volume. |
+| 5. Digital templates | Genuinely passive after launch, est. under 1 h/week. Income does not depend on continued work. | Clean. | Marketplaces reward volume and listing optimisation as much as quality; supply is unlimited. |
+| 6. Small paid tool, browser extension or marketplace app (Shopify, Xero, WordPress, Chrome) | Est. 1 to 4 h/week. Platform API and policy changes force periodic work; otherwise income persists. Closest software model to passive. | Clean. Marketplace review manipulation is the main temptation and is prohibited conduct. | Rewards quality: public ratings and reviews drive marketplace ranking. Marketplace supplies the distribution a no-audience founder lacks. |
+| 7. Index funds / savings (baseline) | Fully passive, effectively 0 h/week. | Clean. | Not applicable. |
+
+- The baseline shows what "passive" really pays: about 4.5 to 6.5% on cash and a long-run 9% or so on shares before fees and tax. On a budget in the low hundreds that is tens of dollars a year. On A$10,000 it is roughly A$450 to $650 a year in savings interest. Any side project claiming passive income of A$500 a month is claiming the equivalent yield of roughly A$65,000 to A$130,000 of invested capital, which is why such income is rare and never free of work.
+- The useful question is therefore not "which model is passive" but "which model converts a few hundred front-loaded hours into an asset that needs little upkeep". Only models 5 and 6 fit that shape; of those, model 6 has the better payoff when it works and rewards quality more clearly, though its median outcome is still near zero.
+- Data products and licensing were asked about but not researched; I found no sources and cannot assess them.
+
+### Gaps
+- No measured hours-per-week data for any model.
+- No revenue distribution for Chrome extensions, WordPress plugins or the Xero App Store; nothing at all was found on Xero developer earnings.
+- Shopify figures are third-party estimates from public pricing and review counts, not billing data.
+- Data products and licensing models: not researched.
+- No source found on Australian disclosure requirements for AI voice agents answering business calls.
+- Google's own review policy (review gating) was not retrieved.
+
 ## Cross-model ranking for the stated person (inference only)
 
 ### Takeaway
-On the evidence available, expected income for one person working evenings with no audience ranks: productised services first, niche micro-SaaS second, rank-and-rent third, digital products fourth, paid newsletter or content site last. This ranking is an inference from base rates and structure; no source compares these models directly.
+On expected income alone, the ranking for one person working evenings with no audience is: productised services first, niche micro-SaaS second, rank-and-rent third, digital products fourth, paid newsletter or content site last. Once the added criteria apply (passive, ethical, quality-rewarding), productised services drop out for failing passivity and rank-and-rent for failing ethics, leaving a small paid tool or marketplace app as the best fit, digital templates second, and index investing as the honest baseline; all three have low expected income at this budget. This ranking is an inference from base rates and structure; no source compares these models directly.
 
 ### Cited Findings
 - About half of Stripe-verified indie products earn $0 and 2.4% reach $100K ARR — [TechStartups, Sep 2026](https://techstartups.com/2026/09/28/what-percentage-of-indie-hacker-products-make-100k-in-arr/)
