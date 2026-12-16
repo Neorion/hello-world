@@ -84,6 +84,8 @@ Use the same shape every time: **"It depends on X. If X, I would choose A becaus
 
 **What you give up.** Managed services trade money and some lock-in for less operational work. Running it yourself gives control and portability and requires people, on-call cover and discipline.
 
+**Strong answers mention** the cost of the people as well as the bill, and checking that the managed service offers the exact product, version and features the application relies on.
+
 ## 7. Batch or streaming
 
 | Leans towards batch | Leans towards streaming |
@@ -107,6 +109,8 @@ Use the same shape every time: **"It depends on X. If X, I would choose A becaus
 | No team exists to own a shared platform | A team can own and run the shared layer |
 
 **What you give up.** Direct connections are quick to build and become a tangle as they multiply: with ten systems there are up to forty-five possible pairs. A shared layer brings consistency and insulation from change, and can become a bottleneck or a single point of failure if it is badly run or holds business logic that belongs in the systems.
+
+**Strong answers mention** who will own and fund the shared layer, and keeping business rules out of it.
 
 ## 9. Migrate in one cut-over or in stages
 

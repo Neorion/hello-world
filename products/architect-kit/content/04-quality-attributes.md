@@ -23,7 +23,7 @@ You may hear these called non-functional requirements, NFRs, or "the -ilities". 
 !!! tip "Turning a vague answer into a requirement"
     "It needs to be highly available" is not a requirement. Follow up with: "If it went down at two in the afternoon on a weekday, how long before someone senior gets a phone call?" The answer to that is the real requirement.
 
-## Availability in real time
+## Availability in hours and minutes
 
 Availability targets are usually quoted in "nines". Learn what they mean in hours and minutes, because the difference between them is the difference between architectures.
 
@@ -91,11 +91,11 @@ Average rates hide peaks. Unless you are told otherwise, assume the busiest peri
 !!! example "A sixty-second estimate"
     *Five million sensor readings a day, about 1 kilobyte each, kept for three years.*
 
-    Rate: 5,000,000 ÷ 86,400 is about 58 a second on average. Call it 300 a second at peak.
+    Rate: 5,000,000 ÷ 86,400 is about 58 a second on average. Assume the peak is five times that and call it 300 a second.
 
     Storage: 5 million × 1 KB is 5 GB a day. Over a year that is about 1.8 TB, and over three years about 5.5 TB before compression or replication.
 
-    Conclusion: the write rate is modest and a single well-sized database could take it. The storage is large enough that old data should move to cheaper storage. That conclusion, not the arithmetic, is what the interviewer wants.
+    Conclusion: the write rate is modest and a single well-sized database could take it. Five or six terabytes also fits in one database, so moving older data to cheaper storage is a way to save money later, not something the design depends on. The interviewer wants that conclusion. The arithmetic is only how you reach it.
 
 ## Speed: rough orders of magnitude
 
@@ -110,7 +110,7 @@ Exact figures vary with hardware and network. The orders of magnitude are what m
 | A call between continents | A hundred milliseconds or more |
 | What a person notices as a delay | Around a tenth of a second and up |
 
-Two lessons follow. A chain of ten service calls is slow even when each is fast. And distance costs time that no amount of hardware removes, which is why data is placed near its users.
+Two lessons follow. Delays add up along a chain: ten calls, each doing a few milliseconds of work, is tens of milliseconds, and the occasional slow call or failure in any one of them is felt by the whole chain. And distance costs time that no amount of hardware removes, which is why data is placed near its users.
 
 ## A short list for the interview
 

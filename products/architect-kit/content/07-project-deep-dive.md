@@ -1,6 +1,6 @@
 # The project deep dive
 
-At some point you will be asked to describe something you have worked on. It is the round candidates prepare least and the one where an interviewer learns most, because it is the only part of the process based on what you have actually done.
+At some point you will be asked to describe something you have worked on. It is the round candidates prepare least and the one where an interviewer learns most, because it is based on what you have actually done, in more depth than any other round.
 {: .lede }
 
 ## What they are looking for
@@ -58,7 +58,7 @@ Say "we" for what the team did and "I" for what you personally decided, proposed
 
 ## Confidentiality
 
-Do not disclose anything your employer or client would consider confidential: names of clients where that is sensitive, security details, commercial terms, unreleased plans. You can tell a good story without them. Say "a large retailer" or "a utility", round the numbers, and leave out anything that would identify a vulnerability. If asked for something you should not share, say so directly. Interviewers respect it, because they will want the same discretion from you.
+Do not disclose anything your employer or client would consider confidential: client names, security details, commercial terms, unreleased plans. Leave a client's name out unless the work is already public. Your employment contract or a non-disclosure agreement may set stricter limits, so check them. You can tell a good story without them. Say "a large retailer" or "a utility", round the numbers, and leave out anything that would identify a vulnerability. If asked for something you should not share, say so directly. Interviewers respect it, because they will want the same discretion from you.
 
 ## If you did not have the architect title
 

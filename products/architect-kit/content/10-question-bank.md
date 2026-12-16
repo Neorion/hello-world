@@ -109,6 +109,30 @@ Mark each question as you go: solid, shaky or blank. Spend your study time on th
 | How do you prioritise non-functional requirements when they conflict? | Tie each to a business consequence and have the accountable person choose; record the choice |
 | What is the difference between a solution architect and an enterprise architect? | Shape of one solution versus the direction of the whole organisation's technology and how it serves strategy; the solution architect works within the enterprise architect's guardrails |
 
+## AI in solutions
+
+| Question | A strong answer covers |
+|---|---|
+| When is a language model the right tool, and when is it not? | Good for drafting, summarising, classifying and searching unstructured text; poor where the answer must be exact, repeatable or provably correct, where ordinary code or a rule does better |
+| How do you give a model knowledge of your organisation's documents? | Search for relevant passages at the time of the question and include them in the request (retrieval-augmented generation); compared with further training it stays current, can show sources and respects access rules |
+| What is a hallucination and how do you reduce the harm? | A fluent answer that is wrong or unsupported; ground answers in retrieved sources, show the sources, allow "not found", keep a person in the loop where errors are costly |
+| How do you test a system whose output varies? | A fixed set of representative inputs with approved answers or scoring criteria, run on every change to model, instructions or data; plus sampling of live output by people who know the subject |
+| What is prompt injection and how do you design for it? | Text in a document or message that the model treats as an instruction; assume it will happen, limit what the model can do, separate trusted instructions from untrusted content, require approval for actions |
+| What are the data protection questions for a hosted model? | What is sent, where it is processed, whether it is kept or used for training, the contract terms, and whether personal data can be removed first |
+| What drives the cost and speed of a model-based feature? | Amount of text in and out per request, model size, request volume; reduce with shorter context, caching, and smaller models for simple cases |
+| When would you let a model take actions, not only write text? | When the actions are low-risk or reversible, permissions are narrow, every action is logged, and anything costly needs a person's approval |
+
+## Frameworks you may be asked about
+
+Enterprise panels sometimes ask which frameworks you use. A sentence on each is usually enough, with an example of where it helped.
+
+| Name | What it is | A sensible position |
+|---|---|---|
+| C4 model | A way of drawing software at four levels: context, containers, components and code | Useful for the first two levels, which are what step 3 and step 4 of the design method produce |
+| TOGAF | An enterprise architecture framework from The Open Group, built around a staged method for developing architecture | Know the vocabulary if the employer uses it; say you take what helps and do not apply all of it to every project |
+| Well-architected frameworks | Each large cloud provider's review guide, organised under headings such as reliability, security, cost, operations and performance | A good checklist for step 6. Read the one for the platform the employer uses |
+| ISO/IEC 25010 | A standard list of software quality characteristics | A source for the quality attributes in Chapter 4 when someone asks where your list comes from |
+
 ## Using the bank
 
-Do twenty questions a session, aloud, with a one-minute limit each. For any you marked shaky, write a three-line answer and come back to it two days later. For any you marked blank that matter for the role, read one good primary source on the topic, then explain it aloud to an imaginary colleague. Being able to say it is the test. Recognising it on the page is not.
+Do two or three sections a session, aloud, with a one-minute limit for each question. For any you marked shaky, write a three-line answer and come back to it two days later. For any you marked blank that matter for the role, read one good primary source on the topic, then explain it aloud to an imaginary colleague. Being able to say it is the test. Recognising it on the page is not.

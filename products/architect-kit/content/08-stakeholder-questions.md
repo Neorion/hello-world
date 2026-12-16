@@ -1,6 +1,6 @@
 # Stakeholder and behavioural questions
 
-An architect has responsibility without authority. You rarely manage the people who build your designs, fund them or approve them. This round checks whether you can get good decisions made anyway.
+An architect works by influence, not line authority. You rarely manage the people who build your designs, fund them or approve them. This round checks whether you can get good decisions made anyway.
 {: .lede }
 
 ## The shape of a good answer

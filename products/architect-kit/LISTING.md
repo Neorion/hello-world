@@ -36,7 +36,7 @@ US$49 (suggested). Charge one price; no launch discount is needed.
 
 **Summary (one line under the name)**
 
-A method for the design round, three worked scenarios, a 64-question bank, a 30-day plan and five editable templates.
+A method for the design round, four worked scenarios, a 72-question bank, a 30-day plan and five editable templates.
 
 **Description**
 
@@ -48,10 +48,10 @@ A method for the design round, three worked scenarios, a 64-question bank, a 30-
 >
 > **What you get**
 >
-> - **The guide (PDF, 63 pages).** Twelve chapters with diagrams and example answers.
+> - **The guide (PDF, 69 pages).** Twelve chapters with diagrams and example answers.
 > - **Solution Design Document** template (Word).
 > - **Architecture Decision Record** template with a worked example (Word).
-> - **Requirements and quality attributes checklist**, 56 questions (Word).
+> - **Requirements and quality attributes checklist**, 58 questions (Word).
 > - **Options and trade-off matrix** with the arithmetic done for you and a worked example (Excel / Google Sheets).
 > - **Project story worksheet** for the three stories you will be asked about (Word).
 >
@@ -62,11 +62,11 @@ A method for the design round, three worked scenarios, a 64-question bank, a 30-
 > 3. A method for the design round
 > 4. Quality attributes and the numbers behind them
 > 5. Ten trade-offs you must be able to argue both ways
-> 6. Three worked scenarios: a cloud migration, a post-acquisition customer view, a telemetry platform
+> 6. Four worked scenarios: a cloud migration, a post-acquisition customer view, a telemetry platform, an AI support assistant
 > 7. The project deep dive
 > 8. Stakeholder and behavioural questions
 > 9. Case studies and presentations
-> 10. Technical question bank: 64 questions with what a strong answer covers
+> 10. Technical question bank: 72 questions with what a strong answer covers
 > 11. Your questions, warning signs and the offer
 > 12. The 30-day plan
 >

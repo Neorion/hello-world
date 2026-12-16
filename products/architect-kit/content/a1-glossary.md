@@ -8,7 +8,7 @@ Plain definitions of terms used in this guide and commonly heard in architect in
 | API | A defined way for one piece of software to request something from another |
 | API gateway | A single entry point in front of a set of APIs that handles common concerns such as authentication and rate limiting |
 | Asynchronous | The sender does not wait for the receiver to finish; the work is completed later |
-| Availability zone | One of several separate data centres within a cloud region |
+| Availability zone | One of several physically separate sites within a cloud region, each made up of one or more data centres |
 | Batch | Processing data in scheduled groups, not as each item arrives |
 | Cache | A fast temporary copy of data kept to avoid repeating slow work |
 | Circuit breaker | A safeguard that stops calls to a failing dependency for a time so the failure does not spread |

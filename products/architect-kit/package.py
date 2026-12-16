@@ -33,7 +33,7 @@ TEMPLATES = [
 ]
 
 # A phrase that appears on each page we want to show as a sample on the sales page
-SAMPLE_PHRASES = ["Step 1. Clarify the problem", "Availability in real time", "The sizing, done aloud"]
+SAMPLE_PHRASES = ["Step 1. Clarify the problem", "Availability in hours and minutes", "The sizing, done aloud"]
 
 LICENCE = """THE SOLUTION ARCHITECT INTERVIEW KIT - LICENCE
 

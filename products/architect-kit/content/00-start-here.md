@@ -3,14 +3,14 @@
 This kit is for people interviewing for a solution architect role: senior engineers and tech leads stepping up, infrastructure and integration specialists moving across, business analysts and consultants moving towards the technical side, and working architects who have not interviewed for a while.
 {: .lede }
 
-It is built around one idea. A solution architect interview is not a knowledge test. Interviewers are watching how you take a vague problem, find its real constraints, lay out options, choose one, and explain the cost of your choice to people who do not share your background. Almost every round is a version of that. So the kit teaches a method you can run under pressure, then gives you material to practise it on.
+It is built around one idea. A solution architect interview is only partly a knowledge test. Interviewers are watching how you take a vague problem, find its real constraints, lay out options, choose one, and explain the cost of your choice to people who do not share your background. Almost every round is a version of that. So the kit teaches a method you can run under pressure, then gives you material to practise it on.
 
 ## What is in the kit
 
 | Item | What it is for |
 |---|---|
 | This guide | The method, the worked scenarios, the question bank and the plan |
-| Solution Design Document template | Practise writing a design the way you would on the job, and bring a sanitised sample if asked |
+| Solution Design Document template | Practise writing a design the way you would on the job, and have a sample ready if asked (read the confidentiality note in the templates appendix first) |
 | Architecture Decision Record template | Capture one decision, its options and its consequences on a page |
 | Requirements and quality attributes checklist | The questions to ask before you draw anything |
 | Options and trade-off matrix (spreadsheet) | Score options against weighted criteria, with the arithmetic done for you |

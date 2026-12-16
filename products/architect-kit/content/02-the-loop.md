@@ -18,7 +18,7 @@ This is a filter, not an assessment of your design ability. The recruiter usuall
 
 Prepare a ninety-second summary of yourself that has three parts: what you do now and at what scale, two examples of architecture-level decisions you have owned, and why this role is the logical next step. Practise it until it sounds like talking, not reciting.
 
-Have a pay answer ready. If you are asked for a figure and would rather not anchor first, it is reasonable to ask what the range for the role is. If you are pressed, give a range you would genuinely accept and say it depends on the full package.
+Have a pay answer ready. If you are asked for a figure and would rather not anchor first, it is reasonable to ask what the range for the role is. If you are pressed, give a range and say it depends on the full package. Employers tend to hear the bottom of a range, so make the bottom a figure you would be pleased with, not the lowest you would take. Rules differ by country: in some places employers must publish the range or may not ask about your pay history, so check what applies where you are.
 
 Use the call to gather information. Ask about the stages, who is on the panel, whether the role is attached to a programme or a standing team, and why the position is open.
 
@@ -62,7 +62,7 @@ Many design rounds now happen on a video call. A few practical points make a dif
 - Find out which drawing tool they use and practise in it beforehand. Drawing boxes and arrows quickly is a skill, and fumbling with a tool eats minutes you do not have.
 - If you can choose, use something simple. A plain shared whiteboard beats a full diagramming suite.
 - Say what you are drawing as you draw it. Silence on a call feels much longer than silence in a room.
-- Keep a sheet of paper next to you with your method written on it (the seven steps from Chapter 3). Nobody minds a candidate glancing at notes.
+- Keep a sheet of paper next to you with your method written on it (the seven steps from Chapter 3). Most interviewers accept a short method card, and it is better to mention that you have one than to be seen looking away. Do not read answers from notes: on camera it is obvious.
 
 !!! warn "The mistake that carries across every stage"
     Answering at length. A good first answer is one to two minutes, ends with a clear point, and leaves room for the interviewer to steer. If you have been talking for three minutes without a question, stop and ask "would you like me to go deeper on any of that?"

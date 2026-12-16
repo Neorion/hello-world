@@ -11,7 +11,7 @@ Some employers, especially consultancies, vendors and anyone hiring at a senior 
 - Can a non-technical person follow it?
 - How do you behave when questioned?
 
-The last carries the most weight. The presentation gets you to the questions; the questions decide the outcome.
+The last often carries the most weight, because the questions are where the panel finds out whether you understand what is on your slides.
 
 ## Reading the brief
 
@@ -22,7 +22,7 @@ Read it three times. First for the story. Second with a pen, marking every numbe
 3. What is stated, and what has been left out on purpose?
 4. What are the two or three constraints everything else depends on?
 
-Briefs always have gaps. You cannot ask questions in advance in most processes, so make assumptions, write them on a slide, and say them early. If you are allowed to ask questions beforehand, do: it is noticed.
+Briefs always have gaps. Often you cannot ask questions in advance, so make assumptions, write them on a slide, and say them early. If you are allowed to ask questions beforehand, do: it is noticed.
 
 ## A structure that works
 
@@ -34,10 +34,12 @@ For a twenty-minute presentation, aim for eight slides. One idea per slide, larg
 | 2. The situation as I understand it | The problem, the goals, the constraints, in the client's words | 2&nbsp;min |
 | 3. Assumptions | What you have assumed where the brief was silent | 1&nbsp;min |
 | 4. Options considered | Two or three, compared against the same criteria in one table | 3&nbsp;min |
-| 5. The proposed solution | One diagram, at a level a business sponsor can follow | 5&nbsp;min |
+| 5. The proposed solution | One diagram, at a level a business sponsor can follow | 4&nbsp;min |
 | 6. How we get there | Phases, what is delivered first, rough timescale | 3&nbsp;min |
 | 7. Risks and how they are handled | The top three or four, each with a response | 3&nbsp;min |
 | 8. What I need from you | Decisions required and next steps | 2&nbsp;min |
+
+That adds up to nineteen minutes, which leaves one in hand.
 
 Keep a few backup slides behind the last one: a more detailed diagram, cost assumptions, the options you ruled out early. Jumping to a prepared backup slide in answer to a question is one of the most convincing things a candidate can do.
 
@@ -84,6 +86,16 @@ Some processes give you thirty to sixty minutes alone with the brief. Divide the
 - **Last quarter:** rehearse once, out loud if you can, against the clock. Cut whatever overruns.
 
 Candidates who spend all the time on the diagram and never rehearse run out of time in front of the panel. A plain presentation that finishes is better than an impressive one that does not.
+
+## If the role is pre-sales
+
+For a vendor or pre-sales role the exercise is often a mock customer meeting, with the panel playing the customer. Three things change.
+
+- **Discovery comes first.** Before showing anything, ask what the customer is trying to achieve, what they use today, what it costs them, who decides and by when. A demonstration given before those questions is a product tour.
+- **Show only what answers their problem.** Pick the two or three capabilities that match what you heard and link each one to something they said. Leave the rest out.
+- **Treat objections as questions.** Repeat the concern back, answer it honestly, including where the product is weak or a competitor is stronger, and check whether you have answered it. Panels for these roles watch closely for candidates who claim a product can do something it cannot.
+
+The eight-slide structure still works. Slide 2 becomes what you learned in discovery, and slide 4 compares the customer's realistic choices, including doing nothing.
 
 ## Practical points
 

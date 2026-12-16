@@ -1,6 +1,6 @@
 # What the interview is really testing
 
-Candidates who fail architect interviews rarely fail on knowledge. They fail because they answered a different question from the one being asked: they showed how much they know when the interviewer wanted to see how they decide.
+Many candidates who fail architect interviews do not fail on knowledge. They fail because they answered a different question from the one being asked: they showed how much they know when the interviewer wanted to see how they decide.
 {: .lede }
 
 ## The job behind the interview
@@ -13,7 +13,7 @@ That is why the interview looks the way it does. An employer cannot watch you wo
 
 ### 1. You bring structure to ambiguity
 
-You will be given a problem with half the information missing, on purpose. The interviewer wants to see whether you notice what is missing and ask for it in a sensible order, or whether you start drawing boxes straight away. Starting to draw in the first two minutes is the most common way to fail a design round.
+You will be given a problem with half the information missing, on purpose. The interviewer wants to see whether you notice what is missing and ask for it in a sensible order, or whether you start drawing boxes straight away. Starting to draw in the first two minutes is one of the surest ways to do badly in a design round.
 
 ### 2. You reason in trade-offs
 
@@ -21,7 +21,7 @@ There is no correct architecture, only one that fits a set of constraints better
 
 ### 3. You have breadth, and you are honest about depth
 
-Nobody is deep in everything. Interviewers probe until they find the edge of your knowledge, then watch what you do. The right move is to say where your direct experience ends and reason from principles past that point. Bluffing is nearly always detected, and it costs more than the gap would have.
+Nobody is deep in everything. Interviewers probe until they find the edge of your knowledge, then watch what you do. The right move is to say where your direct experience ends and reason from principles past that point. Bluffing is usually detected, because the next question goes one level deeper, and it costs more than the gap would have.
 
 !!! say "Useful words at the edge of your knowledge"
     "I have not run that in production myself. From what I understand of how it works, I would expect the main concern to be X, and I would want to validate that with someone who has operated it before committing."
@@ -57,7 +57,7 @@ After you leave, the panel has to justify a decision to each other. They are not
 - "Explained the trade-off between the two options clearly and picked one. Changed their mind sensibly when I added a constraint."
 - "Could not describe their own contribution on the project they presented."
 
-Read those again. Every one is about behaviour, not facts. The rest of this guide is organised to produce the first and third kind of note.
+Every one of those notes describes behaviour. None describes a fact the candidate knew or did not know. The rest of this guide is organised to produce the first and third kind of note.
 
 ## Coming from another role
 

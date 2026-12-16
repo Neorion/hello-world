@@ -32,7 +32,6 @@ ACCENT = RGBColor(0x1F, 0x5F, 0xD1)
 GREY = RGBColor(0x6B, 0x75, 0x85)
 INK_HEX, TINT_HEX = "14213D", "F3F6FB"
 PAGE_WIDTH_CM = 17.0  # A4 minus 2 cm margins each side
-FOOTER = "From The Solution Architect Interview Kit. For the purchaser's own use."
 
 
 # ---------------------------------------------------------------- Word helpers
@@ -75,9 +74,8 @@ def new_document(title_in_header):
     header_par = section.header.paragraphs[0]
     run = header_par.add_run(title_in_header)
     run.font.size, run.font.color.rgb = Pt(8), GREY
-    footer_par = section.footer.paragraphs[0]
-    run = footer_par.add_run(FOOTER)
-    run.font.size, run.font.color.rgb = Pt(7.5), GREY
+    # No footer: documents made from these templates may be shown to an employer or an
+    # interviewer, so they carry no branding. The licence is in READ-ME-FIRST.txt.
     return doc
 
 
@@ -429,6 +427,7 @@ CHECKLIST = [
         "Where must data be stored, and where must it not be?",
         "How long must it be kept, and when must it be deleted?",
         "How accurate and how fresh must it be?",
+        "Is it acceptable for two users to briefly see different answers?",
         "Is there existing data to migrate, and what state is it in?",
         "Who needs reports or analysis, and how current must they be?",
     ]),
@@ -461,6 +460,7 @@ CHECKLIST = [
         "What technologies or platforms are mandated or prohibited?",
         "What skills does the delivery team have?",
         "Which decisions have already been made?",
+        "What is most likely to change after go-live, and how often will it be released?",
         "What other projects does this depend on, or compete with?",
     ]),
     ("Cost", [
@@ -514,7 +514,7 @@ def build_story_worksheet():
 
     page_break(doc)
     doc.add_paragraph("The numbers", style="Heading 1")
-    guidance(doc, "Write these down now. Numbers recalled under pressure sound invented.")
+    guidance(doc, "Write these down now. Numbers you have to invent on the spot sound invented.")
     table(doc, ["Measure", "Value"],
           [["Users or customers", ""], ["Volumes (per day, at peak)", ""], ["Data size", ""],
            ["Team size", ""], ["Duration", ""], ["Cost to build / to run, if known", ""],
@@ -695,8 +695,8 @@ def build_matrix():
         ("", False),
         ("What the numbers mean", True),
         ("Weighted score = sum of (weight x score) divided by sum of weights, counted only over criteria that have a score.", False),
-        ("It is a weighted average, so it is always between 1 and 5 and options can be compared even if a criterion is left blank.", False),
-        ("'Criteria scored' shows how many criteria each option has been scored on. Compare options only when these match.", False),
+        ("It is a weighted average, so it is always between 1 and 5.", False),
+        ("'Criteria scored' shows how many criteria each option has been scored on. Compare options only when these match: an option with a criterion left blank is not judged on the same basis as the others.", False),
         ("", False),
         ("A caution", True),
         ("A weighted score makes a judgement look like a calculation. Use it to structure the discussion and to show your reasoning, not to replace it.", False),

@@ -1,6 +1,6 @@
 # The 30-day plan
 
-About five hours a week for four weeks. Each week has a theme, three or four sessions, and one thing to produce. If you have less time, do the items marked with a star and skip the rest.
+Four weeks of work at about five hours a week, with a couple of days in hand before the interview. Each week has a theme, four or five sessions, and one thing to produce. If you have less time, do the items marked with a star and skip the rest.
 {: .lede }
 
 Practise aloud. Reading about design interviews feels like progress and is mostly not. Talking through a design against a timer, alone in a room, feels awkward and is where the improvement comes from.
@@ -10,7 +10,7 @@ Practise aloud. Reading about design interviews feels like progress and is mostl
 | Session | What to do | Time |
 |---|---|---|
 | 1 ★ | Read Chapters 1 to 3. Write the seven steps on a card from memory. | 60&nbsp;min |
-| 2 ★ | Fill in the project story worksheet for your strongest story. Tell it aloud in under three minutes. Record it on your phone and listen once. | 75&nbsp;min |
+| 2 ★ | Read Chapter 7. Fill in the project story worksheet for your strongest story. Tell it aloud in under three minutes. Record it on your phone and listen once. | 90&nbsp;min |
 | 3 | Fill in the worksheet for your "went wrong" and "people" stories. | 75&nbsp;min |
 | 4 | Draw each of the three stories in under three minutes, six to ten boxes each. | 45&nbsp;min |
 
@@ -32,16 +32,16 @@ Practise aloud. Reading about design interviews feels like progress and is mostl
 
 | Session | What to do | Time |
 |---|---|---|
-| 1 ★ | Scenario 1 from Chapter 6. Read only the prompt. Run the seven steps aloud for 40 minutes with a timer, drawing on paper or a whiteboard. Then read the worked answer and note three differences. | 75&nbsp;min |
+| 1 ★ | Scenario 1 from Chapter 6. Read only the prompt. Run the seven steps aloud for 45 minutes with a timer, drawing on paper or a whiteboard. Then read the worked answer, note three differences, and score yourself with the table at the end of Chapter 3. | 75&nbsp;min |
 | 2 ★ | Scenario 2, same method. | 75&nbsp;min |
-| 3 | Scenario 3, same method. | 75&nbsp;min |
+| 3 | Scenario 3 or 4, whichever is closer to the role, same method. | 75&nbsp;min |
 | 4 | Redo whichever scenario went worst, changing one answer from steps 1 and 2 so the design has to change. | 60&nbsp;min |
 | 5 | Write an architecture decision record for the hardest decision in one of the scenarios, using the template. | 45&nbsp;min |
 
 **Produce:** three scenario diagrams with their four lists (scope, requirements, decisions, risks), and one decision record.
 
 !!! tip "Find a partner for one session"
-    If you can persuade a colleague or friend to play interviewer for one scenario, do. Give them the "When the interviewer pushes back" table from Chapter 3 and ask them to add one new constraint and challenge one decision. Twenty minutes of that is worth two hours alone.
+    If you can persuade a colleague or friend to play interviewer for one scenario, do. Give them the "When the interviewer pushes back" table from Chapter 3 and ask them to add one new constraint and challenge one decision. It is the closest thing to the real round you can arrange.
 
 ## Week 4: people, presentation and polish
 
@@ -49,14 +49,15 @@ Practise aloud. Reading about design interviews feels like progress and is mostl
 |---|---|---|
 | 1 ★ | Chapter 8. Write four bullet points for each of your six situations. Answer five questions from the tables aloud. | 75&nbsp;min |
 | 2 ★ | Research the employer: what they sell, their scale, recent news, their technology where it is public, the people on the panel. Prepare your ninety-second introduction and your questions for them from Chapter 11. | 60&nbsp;min |
-| 3 | Question bank: remaining sections, then revisit everything marked shaky. | 75&nbsp;min |
+| 3 | Question bank: the next three sections, aloud. | 60&nbsp;min |
 | 4 | If a presentation is part of the process, build the eight slides from Chapter 9 for one of the scenarios and deliver it to the clock. If not, do one more timed design round on a scenario you invent from the employer's own business. | 75&nbsp;min |
+| 5 | Question bank: the last three sections, then revisit everything marked shaky. | 60&nbsp;min |
 
 **Produce:** behavioural notes, employer notes, your introduction and your questions.
 
 ## New scenarios to practise on
 
-When you have used the three in Chapter 6, try these. Each is one sentence, as it would be in an interview. Invent the answers to your own clarifying questions, then change one and see what moves.
+When you have used the four in Chapter 6, try these. Each is one sentence, as it would be in an interview. Invent the answers to your own clarifying questions, then change one and see what moves.
 
 - A hospital group wants patients to book and change appointments online across twelve sites that use three different scheduling systems.
 - A bank wants to send customers a notification within five seconds of any card transaction.
@@ -80,14 +81,14 @@ When you have used the three in Chapter 6, try these. Each is one sentence, as i
 
 ## On the day
 
-- [ ] In the design round, ask questions for the first five minutes. Do not draw until you have written scope and requirements.
+- [ ] In the design round, spend the first ten minutes on questions. Do not draw until you have written scope and requirements.
 - [ ] Say your assumptions aloud.
 - [ ] For every significant choice: the options, your choice, the reason, the cost.
 - [ ] Check the clock at the halfway point.
 - [ ] Leave three minutes for a summary.
 - [ ] Keep first answers under two minutes everywhere else.
 - [ ] When you do not know, say so and reason from what you do know.
-- [ ] Ask your questions, including the one about concerns.
+- [ ] Ask your questions.
 
 ## Afterwards
 

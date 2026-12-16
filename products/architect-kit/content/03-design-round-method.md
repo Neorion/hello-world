@@ -1,6 +1,6 @@
 # A method for the design round
 
-You cannot predict the scenario. You can decide in advance how you will spend the time. This chapter gives you seven steps and a time budget for each, so that when the problem arrives you are working out the answer, not working out what to do next.
+You cannot predict the scenario. You can decide in advance how you will spend the time. This chapter gives you seven steps and a time budget for each, so that when the problem arrives you can spend your attention on the answer.
 {: .lede }
 
 ## The seven steps
@@ -19,14 +19,14 @@ You cannot predict the scenario. You can decide in advance how you will spend th
   <g font-size="9.5" fill="#5b6676">
     <text x="179" y="82" text-anchor="middle">Context</text>
     <line x1="0" y1="104" x2="202" y2="104" stroke="#5b6676" stroke-width="1"/>
-    <text x="101" y="120" text-anchor="middle">Understand before you draw</text>
+    <text x="101" y="120" text-anchor="middle">Understand before you design</text>
     <line x1="204" y1="104" x2="540" y2="104" stroke="#1f5fd1" stroke-width="1.5"/>
     <text x="372" y="120" text-anchor="middle" fill="#1f5fd1" font-weight="700">Where most of the marks are</text>
     <line x1="542" y1="104" x2="680" y2="104" stroke="#5b6676" stroke-width="1"/>
     <text x="611" y="120" text-anchor="middle">Test it and close</text>
   </g>
 </svg>
-<figcaption>A 45-minute design round. For 60 minutes, give the extra time to steps 4 and 5. For 30 minutes, halve everything and make only one or two decisions in step 5.</figcaption>
+<figcaption>A 45-minute design round. The steps take 43 minutes, which leaves two spare for a slow start or a late question. For 60 minutes, give the extra time to steps 4 and 5. For 30 minutes, cut every step by about a third and make only one or two decisions in step 5. A 90-minute round usually adds a second scenario or a long discussion: run the 60-minute version and keep the rest for their follow-up questions.</figcaption>
 </figure>
 
 ### Step 1. Clarify the problem (5 minutes)
@@ -42,7 +42,7 @@ Write the answers in a corner of the board under **Scope**. If the interviewer s
 
 ### Step 2. Qualify with numbers and constraints (5 minutes)
 
-Now get the facts that will drive the design. Chapter 4 has the full list. In an interview you only have time for the handful that matter most.
+Now get the facts that will drive the design. Chapter 4 explains each one and the checklist template has the full set of questions. In an interview you only have time for the handful that matter most.
 
 - **Scale.** How many users, transactions or devices? What does the peak look like?
 - **Availability.** What happens to the business if this is down for an hour? For a day?
@@ -80,7 +80,7 @@ For each one, use the same four sentences:
 3. **The choice and the reason.** "I would use a queue, because the warehouse system is known to be slow at peak and I do not want orders to fail when it is."
 4. **The cost.** "The price is that stock levels are slightly out of date, so I need a way to handle an order for something that has just sold out."
 
-Write each decision in one line under **Decisions**. That list is what the interviewers will copy into their notes.
+Write each decision in one line under **Decisions**. It gives the interviewers something easy to copy into their notes.
 
 !!! tip "How to find the hard parts"
     Ask yourself: where is the most data, where is the least reliable dependency, where is the strictest requirement, and where do two teams or two organisations meet? The hard decisions are almost always at one of those four places.
@@ -172,7 +172,7 @@ It happens to everyone. Use one of these, out loud.
 
 - Go back to the requirements list and read it again. The next step is usually to address one of them.
 - Simplify. "Let me first design this for a single region and a tenth of the load, then see what breaks."
-- Ask. "I can see two directions here. Is there one you would prefer I explore?" Used once, this is collaboration. Used five times, it is dependence.
+- Ask. "I can see two directions here. Is there one you would prefer I explore?" Do this once or twice. More than that looks like needing direction.
 
 ## Seven ways candidates lose the design round
 
@@ -184,4 +184,20 @@ It happens to everyone. Use one of these, out loud.
 6. Never mentioning failure, security, operations or cost.
 7. Running out of time with no summary.
 
-Each has a step in the method that prevents it. That is what the method is for.
+Each has a step in the method that prevents it.
+
+## Scoring your own practice
+
+After each timed practice round, score yourself on the seven steps. The scale is this guide's own, not one that employers use, and its job is to show you where to spend the next session.
+
+| Step | 0 | 1 | 2 |
+|---|---|---|---|
+| 1&nbsp;Clarify | Started designing without asking | Asked, but missed the business reason or the scope | Restated the problem and wrote scope down |
+| 2&nbsp;Qualify | No numbers | Some numbers, or assumptions left unstated | Scale, availability, speed, data and constraints written down, assumptions labelled |
+| 3&nbsp;Context | No context diagram | Users and systems drawn, arrows unlabelled | Every user, system and flow labelled before opening the box |
+| 4&nbsp;Main&nbsp;flow | A pile of components with no flow | Flow walked, but in product names | One flow followed end to end, components named by responsibility |
+| 5&nbsp;Decide | One design presented as the only one | Options named, but no cost stated | Two or three decisions, each with options, choice, reason and cost |
+| 6&nbsp;Stress | Not done | Two or three of the five covered | Failure, security, scale, operations and cost each addressed, weakest point named |
+| 7&nbsp;Sum&nbsp;up | Ran out of time | A summary without trade-offs or next step | Sixty seconds: problem, shape, decisions, risk, what to build first |
+
+Out of 14. A zero on any step is the thing to fix next, whatever the total. If you recorded yourself, score from the recording, not from memory.

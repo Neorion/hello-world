@@ -35,7 +35,7 @@ Choose three or four that you actually want answered. Listen to the answer and f
 - Is there anything about my background that gives you a concern I could address now?
 - What are the next steps, and when should I expect to hear?
 
-The question about concerns takes some nerve. It is worth asking, because it is your only chance to answer a doubt before the panel discusses you without you there.
+The question about concerns is optional. When the conversation has been open and friendly it can let you answer a doubt before the panel discusses you. Some interviewers find it awkward, so judge the room, and leave it out if the interview has been formal.
 
 ## Warning signs
 
@@ -43,7 +43,7 @@ No workplace is perfect, and one of these alone may mean little. Several togethe
 
 | What you hear | What it may mean |
 |---|---|
-| Nobody can describe what the architect actually decides | Responsibility without authority, or a role that exists on paper |
+| Nobody can describe what the architect actually decides | No decision rights at all, or a role that exists on paper |
 | "We need someone to sort out the architecture" with no named sponsor | You would be asked to fix a political problem with diagrams |
 | Architecture is described only as a gate or approval step | Architects are seen as obstacles, and teams work around them |
 | The last two people in the role left within a year | Find out why before accepting |
@@ -67,9 +67,9 @@ Advice on pay depends heavily on country, sector and employment type, so this se
 - **Know your range before the first call.** Decide the figure you would be pleased with and the figure below which you would decline.
 - **Consider the whole package.** Base pay, bonus, pension or retirement contributions, leave, flexibility, training budget and, for contract roles, the rate against the gap between contracts.
 - **Level matters as much as pay.** If you are offered a title below the one advertised, ask what would be needed to reach the higher one and by when.
-- **Ask for the offer in writing** before resigning from anything.
+- **Do not resign on a verbal offer.** Wait for the written contract, and check whether it is conditional on references, background checks or right-to-work checks. If it is, the safest course is to resign only once those have cleared. Read your current contract's notice period and any restrictions on joining a competitor before you agree a start date.
 - **You can ask for time.** A few days to consider is normal. Pressure to accept on the spot is a warning sign.
-- **Negotiate once, clearly.** State what you would accept and why. Repeated rounds wear down goodwill on both sides.
+- **Negotiate once, clearly.** Ask for the figure you want and give your reason. Keep the lowest figure you would accept to yourself. Repeated rounds wear down goodwill on both sides.
 
 !!! say "Opening a negotiation"
     "Thank you, I am pleased to have the offer and I would like to make this work. Based on the scope we discussed and what I see for comparable roles, I was expecting something closer to this figure. Is there flexibility?"
