@@ -1,0 +1,153 @@
+CUSTOMER MESSAGE SCRIPTS
+22 short messages for SMS and email
+
+Copy a message, replace the words in [square brackets], and send it by SMS or email. Change the wording to sound like you.
+Keep messages short and send them at reasonable hours. Put anything about price or a change to the job in writing, even after a phone call, so both of you can look back at it.
+
+============================================================
+BEFORE THE JOB
+============================================================
+
+1. Reply to a new enquiry
+When: Send the same day if you can.
+
+Hi [name], thanks for getting in touch about [job]. I can come and have a look on [day] at [time]. Does that suit? If you can send a couple of photos first, that would help. [Your name], [business name]
+
+
+2. Confirm a site visit
+When: The day before you inspect the job.
+
+Hi [name], confirming I will be at [address] tomorrow at [time] to look at [job]. It should take about [20] minutes. Let me know if anything changes. [Your name]
+
+
+3. Quote sent
+When: When you email or hand over the quote.
+
+Hi [name], I have emailed your quote for [job]. The total is $[amount] [including GST]. It lists what is included and what is not, and it is valid until [date]. Happy to go through it over the phone if you have questions. [Your name]
+
+
+4. Quote follow-up
+When: Three or four days after the quote, if you have heard nothing.
+
+Hi [name], just checking the quote for [job] reached you. Let me know if you have any questions or would like anything changed. [Your name]
+
+
+5. Last follow-up on a quote
+When: About a week later. It lets you close the loop and plan your work.
+
+Hi [name], I am planning my work for the next few weeks. The quote for [job] is valid until [date]. If you would like to go ahead, let me know and I will book you in. If it is not right for you at the moment, no problem at all. [Your name]
+
+
+6. Quote accepted: deposit and booking
+When: When the customer says yes.
+
+Thanks [name], glad to be doing the job. To book it in, please sign and return the quote. I will send an invoice for the deposit of $[amount]. Once that is paid I will confirm your start date, which looks like [date]. [Your name]
+
+
+7. Declining a job
+When: When the job is not one you can or want to take on.
+
+Hi [name], thanks for thinking of me for [job]. I am not able to take it on [at the moment / as it is outside the work I do], and I would rather tell you now than keep you waiting. I hope you find someone good for it. [Your name]
+
+
+============================================================
+DURING THE JOB
+============================================================
+
+8. Booking confirmation
+When: A day or two before you start.
+
+Hi [name], confirming we start [job] on [day] at [time]. We will need [access to the side gate / the driveway clear / power and water on]. The work should take about [number] days. See you then. [Your name]
+
+
+9. Running late
+When: As soon as you know. Earlier is better.
+
+Hi [name], I am running behind on the job before yours and will be there at about [time] instead of [time]. Sorry for the wait. If that does not suit, let me know and we will find another time. [Your name]
+
+
+10. Need to reschedule
+When: Weather, illness, a supplier delay or an earlier job running over.
+
+Hi [name], sorry, I need to move your job because of [the weather / a delay with materials]. The next day I can do is [day] at [time]. Does that suit? Apologies for the change. [Your name]
+
+
+11. Found a problem on site
+When: When you uncover something that was not in the quote. Stop that part of the work first.
+
+Hi [name], while working on [job] I found [problem]. I have sent you photos. I have stopped work on that part until we have talked. Can I call you in the next hour to go through the options? [Your name]
+
+
+12. Variation needs your approval
+When: After you have talked it through and filled in the variation form.
+
+Hi [name], as discussed, I have emailed a variation for [change]. It adds $[amount] [including GST] and about [time] to the job. If you are happy with it, please sign and send it back and I will go ahead. I will not start that part until I hear from you. [Your name]
+
+
+13. Progress update
+When: At the end of the day on a job that runs for several days.
+
+Hi [name], a quick update on [job]. Today we finished [work done]. Tomorrow we will be doing [next step], starting at [time]. We are on track to finish on [day]. [Your name]
+
+
+============================================================
+FINISHING AND GETTING PAID
+============================================================
+
+14. Job finished
+When: The day you finish.
+
+Hi [name], [job] is finished and the site is cleaned up. Please have a look when you can, and tell me if there is anything you are not happy with so I can sort it out. I will send the invoice [today / tomorrow]. Thanks for having us. [Your name]
+
+
+15. Invoice sent
+When: With the invoice, or straight after.
+
+Hi [name], I have emailed invoice [number] for [job]. The amount due is $[amount], payable by [date]. Bank details are on the invoice. Please use the invoice number as the reference. Thanks again. [Your name]
+
+
+16. Payment received
+When: When the money arrives.
+
+Hi [name], payment received for invoice [number], thank you. It was good working with you. If you need anything else done, you have my number. [Your name]
+
+
+17. Friendly reminder
+When: A day or two after the due date.
+
+Hi [name], a quick reminder that invoice [number] for $[amount] was due on [date]. It may have slipped through, so I have emailed it again. Let me know if you need the bank details or have any questions. Thanks, [Your name]
+
+
+18. Firmer overdue reminder
+When: About a week overdue, if the first reminder was not answered.
+
+Hi [name], invoice [number] for $[amount] is now [number] days overdue. Could you please pay it by [date], or call me today if there is a problem with the work or the invoice. I would like to get it sorted. [Your name], [phone]
+
+
+19. Offer of a payment plan
+When: When the customer says they cannot pay it all at once.
+
+Hi [name], thanks for letting me know. I can split invoice [number] into [number] payments of $[amount], due on [dates]. If that works for you, please reply to confirm and make the first payment by [date]. [Your name]
+
+
+20. Final reminder
+When: Two weeks or more overdue, after a phone call has not worked.
+
+Hi [name], invoice [number] for $[amount] was due on [date] and is still unpaid. I have tried to reach you on [dates]. Please pay the amount, or call me to agree on a plan, by [date]. I would much rather sort this out between us. If I have not heard from you by then, I will need to look at other ways to recover the amount. [Your name], [phone]
+
+
+============================================================
+AFTER THE JOB
+============================================================
+
+21. Asking for a review
+When: A few days after a job that went well and has been paid.
+
+Hi [name], I hope you are happy with [job]. If you have two minutes, an honest review on [where] would help my business a lot. Here is the link: [link]. No pressure, and thanks again. [Your name]
+
+
+22. Replying to a complaint
+When: As soon as you hear there is a problem. Then go and look at it.
+
+Hi [name], thanks for telling me, and sorry you are not happy with [issue]. I would like to come and look at it myself. Can I come by on [day] at [time]? Once I have seen it, we can agree on what happens next. [Your name]
+
